@@ -1,0 +1,275 @@
+[
+  {
+    "event_id": "733656e6-c61e-4073-b503-baf70c248f02",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "科学城站（广州地铁21号线）",
+        "category_name": "地铁站",
+        "address": "广州市黄埔区科学大道与开泰大道交会处西北侧",
+        "source_url": "https://wapbaike.baidu.com/item/%E7%A7%91%E5%AD%A6%E5%9F%8E%E7%AB%99/22808398",
+        "note": "21号线快车停靠站，A1口设于科学大道、B1/C1口设于开泰大道，出站沿科学大道步行可进入绿轴广场片区。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "苏元站（广州地铁6号线/21号线）",
+        "category_name": "地铁站",
+        "address": "广州市黄埔区开创大道与水西路、科丰路交叉路口",
+        "source_url": "https://wapbaike.baidu.com/item/%E8%8B%8F%E5%85%83%E7%AB%99",
+        "note": "6号线与21号线换乘站，21号线快车停靠；A口位于水西路，可换乘多路公交进入科学城。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "广州汇华希尔顿逸林酒店",
+        "category_name": "商务酒店",
+        "address": "广州市黄埔区水西路18号",
+        "source_url": "https://www.hilton.com.cn/zh-HK/hotels/cansrdi-doubletree-by-hilton-hotel-guangzhou--science-city",
+        "note": "官网标注近6号线萝岗站F口、7/21号线水西站A口，毗邻宝能演艺中心，适合赛前入住。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "广州翡翠希尔顿酒店",
+        "category_name": "商务酒店",
+        "address": "广州市科学城中心区凝彩路28号",
+        "source_url": "https://www.hilton.com.cn/zh-HK/hotels/cannihi-hilton-guangzhou-science-city",
+        "note": "官网称步行可达地铁站及购物中心，毗邻广州宝能国际体育演艺中心。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "北方家宴（优托邦科学大道店）",
+        "category_name": "东北菜",
+        "address": "广州市黄埔区科学大道193号优托邦购物中心A座4楼",
+        "source_url": "https://mly.dushiquan.net/guangzhoushi5288/1549/poi_food.html",
+        "note": "位于绿轴广场同侧的科学大道优托邦内，适合赛前聚餐补充碳水。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "香雪公园（萝岗香雪）",
+        "category_name": "公园",
+        "address": "广州市黄埔区萝岗街道",
+        "source_url": "https://www.gz.gov.cn/zt/hcwl/hcsx/gyjq/content/post_11020924.html",
+        "note": "旧羊城八景之一，园内有玉岩书院、萝峰寺，适合赛前半日游。"
+      }
+    ]
+  },
+  {
+    "event_id": "eb52b67e-d029-4527-b8e9-c807fc389d55",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "云山站（广惠城际）",
+        "category_name": "城际铁路站",
+        "address": "惠州市惠城区江北街道云山西路2号",
+        "source_url": "https://wapbaike.baidu.com/item/%E4%BA%91%E5%B1%B1%E7%AB%99/20606574",
+        "note": "A口位于市民乐园西路与云山西路交叉口，出站步行可至惠州体育馆。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "惠州富力万丽酒店",
+        "category_name": "商务酒店",
+        "address": "惠州市惠城区江北东江二路2号",
+        "source_url": "https://www.renaissancehotelhuizhou.com/Contact.html",
+        "note": "官网称位于江北新区核心地带，紧邻市政府、会展中心及华贸新天地。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "康帝国际酒店",
+        "category_name": "商务酒店",
+        "address": "惠州市惠城区桥西街道环城西一路渡口所",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=7e96bc856fb49bb4",
+        "note": "临惠州西湖，赛前可顺路逛西湖，距江北起跑区需打车过江。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "水东街",
+        "category_name": "美食街",
+        "address": "惠州市惠城区水东街",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=29216a9d3f729ffa",
+        "note": "骑楼老街，集合本地小吃与餐饮，合江楼也在此，适合赛后觅食。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "惠州西湖国家风景名胜区",
+        "category_name": "景点",
+        "address": "惠州市惠城区环城西路2号",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=33f6cee9a7cd60a6",
+        "note": "5A级景区，环城西路入口，赛后可就近游览。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "全季酒店（惠州奥林匹克中心店）",
+        "category_name": "商务酒店",
+        "address": "惠州市惠城区惠南大道9号",
+        "source_url": "https://www.wingontravel.com/hotel/detail?HotelID=128015893",
+        "note": "2025年开业，住客评价称离奥体中心近；页面标注距金山湖公园3.4公里。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "格拉迪酒店",
+        "category_name": "商务酒店",
+        "address": "惠州市惠城区河南岸金山湖208号",
+        "distance_m": 1033,
+        "source_url": "https://mbus.mapbar.com/huizhou/5bb6UN5Cv55B4zJ82o5Sw5CN_3B0",
+        "note": "地图页标注距奥林匹克体育场北1033米，终点疏散后可步行到达。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "金山湖公园",
+        "category_name": "公园",
+        "address": "惠州市惠城区河南岸街道金山湖片区（方直珑湖湾东侧）",
+        "source_url": "https://wapbaike.baidu.com/item/%E9%87%91%E5%B1%B1%E6%B9%96%E5%85%AC%E5%9B%AD",
+        "note": "开放式滨水公园，位于奥体中心片区，赛后可散步放松。"
+      }
+    ]
+  },
+  {
+    "event_id": "d56ba928-05f2-4eea-8711-b0c69a317f93",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "梅州西站",
+        "category_name": "高铁站",
+        "address": "梅州市梅县区南口镇葵岗村委会969县道旁",
+        "source_url": "https://wapbaike.baidu.com/item/%E6%A2%85%E5%B7%9E%E8%A5%BF%E7%AB%99",
+        "note": "梅汕、龙龙高铁车站，站前广场设公交、出租车候客区，进梅县城区需再换乘。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "梅州灏豪酒店（梅县区人民广场店）",
+        "category_name": "商务酒店",
+        "address": "梅州市梅县区新荣街14号",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=ae93c101910d35b6",
+        "note": "店名即标人民广场店，位于人民广场商圈，赛前集合方便。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "佳客来（人民广场店）",
+        "category_name": "西餐",
+        "address": "梅州市梅县区府前大道83号",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=3a4b90b0b50c2925",
+        "note": "府前大道沿线，起跑前吃早餐方便。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "三只椰子海南椰子鸡火锅（人民广场店）",
+        "category_name": "火锅",
+        "address": "梅州市梅县区府前大道毅景都20号",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=75ac38c6bfc815fe",
+        "note": "府前大道毅景都，正餐选择，适合赛前补充碳水。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "趣致酒店（梅州东山新天地院士广场店）",
+        "category_name": "商务酒店",
+        "address": "梅州市梅江区学子大道东山新天地1-1号",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=4a443c49ece802ed",
+        "note": "店名含院士广场，位于东山新天地，终点疏散后可步行回酒店。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "庭上楼（东山新天地店）",
+        "category_name": "客家菜",
+        "address": "梅州市梅江区金山街道东山教育基地学海路东山新天地G1061号",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=0c36295c140f1002",
+        "note": "东山新天地内，终点疏散后就餐方便。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "东山谷客家腌面（东山谷店）",
+        "category_name": "客家菜",
+        "address": "梅州市梅江区学子大道东山谷碧桂园商业二103号店",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=a33ebee332004798",
+        "note": "客家腌面早餐店，位于东山谷碧桂园商业街。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "广东中国客家博物馆",
+        "category_name": "博物馆",
+        "address": "梅州市梅江区东山大道2号",
+        "source_url": "https://wapbaike.baidu.com/item/%E5%B9%BF%E4%B8%9C%E4%B8%AD%E5%9B%BD%E5%AE%A2%E5%AE%B6%E5%8D%9A%E7%89%A9%E9%A6%86/23612999",
+        "note": "国家一级博物馆，免费开放，周一闭馆，赛后可就近参观。"
+      }
+    ]
+  },
+  {
+    "event_id": "436f3c3b-bb7e-4754-926b-2a4eb804d818",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "虎门站（广深港高铁）",
+        "category_name": "高铁站",
+        "address": "东莞市虎门镇白沙社区站北路1号",
+        "source_url": "https://wapbaike.baidu.com/item/%E8%99%8E%E9%97%A8%E7%AB%99/7480825",
+        "note": "站内可换乘地铁2号线虎门火车站及穗深城际虎门北站，赛前抵达虎门最便捷。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "东莞虎门豪门大饭店",
+        "category_name": "商务酒店",
+        "address": "东莞市虎门镇虎门大道122号",
+        "source_url": "https://www.grandnobledongguan.com/Contact.html",
+        "note": "官网称高铁虎门站、地铁虎门火车站近在咫尺，位于虎门镇中心。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "新鑫酒店（虎门公园天虹购物中心店）",
+        "category_name": "商务酒店",
+        "address": "东莞市虎门镇连升中路17号1楼（鸿迅大厦）",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/8555782.html",
+        "note": "店名即标虎门公园与天虹购物中心，位于连升中路，离起终点片区近。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "元通寿司（国际店）",
+        "category_name": "日本料理",
+        "address": "东莞市虎门镇连升中路11号虎门国际中心1层",
+        "source_url": "https://you.ctrip.com/food/ctripyouyoustar212/11808762.html",
+        "note": "携程页点评称位于虎门公园斜对面、虎门中心车站对面。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "海澄轩海鲜酒家（虎门店）",
+        "category_name": "粤菜",
+        "address": "东莞市虎门镇金龙南路162号明苑度假村（明苑酒店内）",
+        "source_url": "https://tw.trip.com/restaurant/china/dongguan/detail/restaurant-11656052/",
+        "note": "粤菜老店，携程点评称离虎门公园不远、在虎门国际购物中心斜对面。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "鸦片战争博物馆",
+        "category_name": "博物馆",
+        "address": "东莞市虎门镇解放路113号",
+        "source_url": "https://wapbaike.baidu.com/item/%E9%B8%A6%E7%89%87%E6%88%98%E4%BA%89%E5%8D%9A%E7%89%A9%E9%A6%86",
+        "note": "国家一级博物馆、免费开放，含林则徐销烟池与虎门炮台旧址。"
+      }
+    ]
+  }
+]

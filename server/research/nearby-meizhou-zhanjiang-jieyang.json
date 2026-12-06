@@ -1,0 +1,243 @@
+{
+  "fetched_at": "2026-11-26T20:27:26+08:00",
+  "events": [
+    {
+      "event_id": "d56ba928-05f2-4eea-8711-b0c69a317f93",
+      "event_name": "2026梅州马拉松",
+      "places": [
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "梅州灏豪酒店(梅县区人民广场店)",
+          "address": "梅州市梅县区新荣街14号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=ae93c101910d35b6",
+          "note": "地址取自360地图商户详情页（页内地址为“梅州市梅县区新荣街14号”），店名标注“梅县区人民广场店”，位于人民广场片区新荣街；页面未给到起点的米数，距离未核实。本场半马终点与起点同址。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": null,
+          "name": "佳客来(人民广场店)",
+          "address": "梅州市梅县区府前大道83号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=3a4b90b0b50c2925",
+          "note": "地址取自360地图商户详情页（页内地址“梅州市梅县区府前大道83号”），位于人民广场旁的府前大道；页面未给到起点的距离，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": null,
+          "name": "三只椰子海南椰子鸡火锅(人民广场店)",
+          "address": "梅州市梅县区府前大道毅景都20号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=75ac38c6bfc815fe",
+          "note": "地址取自360地图商户详情页（页内地址“梅州市梅县区府前大道毅景都20号”），店名标注“人民广场店”，在府前大道毅景都；页面未给米数，距离未核实。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "趣致酒店(梅州东山新天地院士广场店)",
+          "address": "梅州市梅江区学子大道东山新天地1-1号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=4a443c49ece802ed",
+          "note": "地址取自360地图商户详情页（页内地址“梅州市梅江区学子大道东山新天地1-1号”），店名标注“院士广场店”，东山新天地紧邻院士广场；页面未给到全马终点的米数，距离未核实。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "梅州鸿儒文化精品酒店",
+          "address": "梅州市梅江区学子大道8号综合楼",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=6e2b6915312fc15f",
+          "note": "地址取自360地图商户详情页（页内地址“梅州市梅江区学子大道8号综合楼”），位于学子大道，与全马终点院士广场（书山路2号）同处东山教育基地片区；页面未给米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "庭上楼(东山新天地店)",
+          "address": "梅州市梅江区金山街道东山教育基地学海路东山新天地G1061号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=0c36295c140f1002",
+          "note": "地址取自360地图商户详情页（页内地址“梅州市梅江区金山街道东山教育基地学海路东山新天地G1061号”），院士广场公交站即在学海路，同处东山教育基地片区；页面未给米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "东山谷客家腌面(东山谷店)",
+          "address": "梅州市梅江区学子大道东山谷碧桂园商业二103号店",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=a33ebee332004798",
+          "note": "地址取自360地图商户详情页（页内地址“梅州市梅江区学子大道东山谷碧桂园商业二103号店”），位于学子大道东山谷碧桂园商业街；页面未给到全马终点院士广场的米数，距离未核实。"
+        }
+      ]
+    },
+    {
+      "event_id": "05dc7fc9-4298-43eb-9cf0-1dab649a99aa",
+      "event_name": "2026湛江半程马拉松赛",
+      "places": [
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "丽呈睿轩湛江海滨观海长廊酒店",
+          "address": "湛江市霞山区海滨大道南42号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=935fc688aa5ec23a",
+          "note": "地址取自360地图商户详情页（页内地址“湛江市霞山区海滨大道南42号”），与起点湛江时代广场同处海滨大道南段；页面未给到起点的米数，距离未核实。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "湛江金润假日酒店",
+          "address": "湛江市霞山区海滨大道南48号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=b6bebf776cd91f26",
+          "note": "地址取自360地图商户详情页（页内地址“湛江市霞山区海滨大道南48号”），门牌48号位于海滨大道南段，与起点同一路段；页面未给米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": null,
+          "name": "海滨美食广场",
+          "address": "湛江市霞山区海滨大道南35号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=1d10c7f3163424dc",
+          "note": "地址取自360地图商户详情页（页内地址“湛江市霞山区海滨大道南35号”），与起点湛江时代广场同处海滨大道南；页面未给到起点的米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": null,
+          "name": "刘福记桂林米粉(海滨店)",
+          "address": "湛江市霞山区海滨大道南43号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=e9394373c8a1bdfd",
+          "note": "地址取自360地图商户详情页（页内地址“湛江市霞山区海滨大道南43号”），店名标注“海滨店”，门牌43号在海滨大道南段；页面未给米数，距离未核实。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "湛江白天鹅酒店",
+          "address": "湛江市赤坎区体育北路9号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=c08da936a45be6c5",
+          "note": "地址取自360地图商户详情页（页内地址“湛江市赤坎区体育北路9号”），终点湛江市体育中心即在体育北路，与该店同一条路；页面未给到终点的米数，距离未核实。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "美丽豪酒店(湛江体育中心金沙湾店)",
+          "address": "湛江市赤坎区人民大道北45号丽晶大厦4楼",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=be1b81186d00d659",
+          "note": "地址取自360地图商户详情页（页内地址“湛江市赤坎区人民大道北45号丽晶大厦4楼”），店名标注“体育中心金沙湾店”，与终点体育中心同处人民大道北—体育北路片区；页面未给米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "御唐府(鲍满楼)",
+          "address": "湛江市赤坎区人民大道北34号体育中心东区二楼",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=aed7af737ef32ab0",
+          "note": "地址取自360地图商户详情页（页内地址“湛江市赤坎区人民大道北34号体育中心东区二楼”），页面写明位于体育中心东区二楼，即终点场内；页面未给到终点拱门的米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "八月小厨·私房粤菜",
+          "address": "湛江市赤坎区沙湾街道体育北路2号御海湾12栋06.07号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=e45017a1cbc4fc49",
+          "note": "地址取自360地图商户详情页（页内地址“湛江市赤坎区沙湾街道体育北路2号御海湾12栋06.07号”），在体育北路御海湾，与终点同路段；页面未给米数，距离未核实。"
+        }
+      ]
+    },
+    {
+      "event_id": "ba14b1c6-7acd-4df9-9d16-1ec5d33d7e4e",
+      "event_name": "2026福达揭阳马拉松",
+      "places": [
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "揭阳宾馆",
+          "address": "揭阳市榕城区榕华街道进贤门大道17号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=5dcbca16475ee83b",
+          "note": "地址取自360地图商户详情页（页内地址“揭阳市榕城区榕华街道进贤门大道17号”），位于揭阳古城北侧进贤门大道；起点潮侨坊在古城南侧望江北路以南，页面未给距离，距离未核实。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "汉庭酒店(进贤门大道店)",
+          "address": "揭阳市榕城区新兴路15号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=7c21fee3e7b2a075",
+          "note": "地址取自360地图商户详情页（页内地址“揭阳市榕城区新兴路15号”），店名标注“进贤门大道店”，位于古城进贤门一带；页面未给到起点潮侨坊的米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": null,
+          "name": "南门蚝烙",
+          "address": "揭阳市榕城区中山路41号南门",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=2bb82e590b3f3f01",
+          "note": "地址取自360地图商户详情页（页内地址“揭阳市榕城区中山路41号南门”），在揭阳古城中山路南门；页面未给到起点潮侨坊的米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": null,
+          "name": "厝客厅",
+          "address": "揭阳市榕城区中山路176号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=0c773f1afb87b2fc",
+          "note": "地址取自360地图商户详情页（页内地址“揭阳市榕城区中山路176号”），位于揭阳古城中山路；页面未给到起点潮侨坊的米数，距离未核实。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "榕江大酒店",
+          "address": "揭阳市榕城区临江北路41号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=b76c53350319316a",
+          "note": "地址取自360地图商户详情页（页内地址“揭阳市榕城区临江北路41号”），终点揭阳楼位于临江北路，与该店同一条路；页面未给到终点的米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "鸿兴美食(临江北路店)",
+          "address": "揭阳市榕城区临江北路1号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=4390629817eff04a",
+          "note": "地址取自360地图商户详情页（页内地址“揭阳市榕城区临江北路1号”），店名标注“临江北路店”，与终点揭阳楼同处临江北路；页面未给米数，距离未核实。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "膳嘉美食",
+          "address": "揭阳市榕城区临江北路新榕商住楼B栋32号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=96472a0f6d795b6d",
+          "note": "地址取自360地图商户详情页（页内地址“揭阳市榕城区临江北路新榕商住楼B栋32号”），在临江北路新榕商住楼，与终点揭阳楼同路段；页面未给米数，距离未核实。"
+        }
+      ]
+    }
+  ]
+}

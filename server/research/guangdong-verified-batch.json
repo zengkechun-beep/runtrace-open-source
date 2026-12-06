@@ -1,0 +1,297 @@
+{
+  "events": [
+    {
+      "name": "2026深圳南山半程马拉松", "city": "深圳", "start_date": "2026-12-20", "event_status": "upcoming",
+      "venue": "沙河西路后海二桥深圳人才公园东门（起点）—海德三道深圳湾体育中心（终点）",
+      "organizer": "深圳市南山区人民政府", "candidate_url": "https://www.szns-marathon.com/sites/",
+      "registration_start": "2026-11-22T10:00:00+08:00", "registration_end": "2026-11-25T12:00:00+08:00",
+      "official_url": "https://www.szns-marathon.com/sites/#/detail/6ac89316e7463/115775?menu_id=1553", "evidence_kind": "organizer",
+      "source_name": "深圳南山半程马拉松官网当前竞赛规程",
+      "summary": "官网当前规程确认12月20日07:30半马21.0975公里、20000人、198元；起点人才公园东门后海二桥、终点深圳湾体育中心海德三道。预报名11月25日12时截止，抽签查询及缴费12月1日至3日；本批核对时预报名已结束。",
+      "additional_evidence": [{"kind": "organizer", "url": "https://event.oss.irunner.mobi/8096/article/202611221235238aig6", "summary": "此为官网竞赛规程栏目通过公开articleinfo接口返回的当前正文地址；正文已按UTF-8读取核对日期、项目、起终点、报名费及窗口。"}],
+      "categories": [{"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 20000, "registration_fee": 198, "registration_status": "closed", "start_venue": "沙河西路后海二桥（深圳人才公园东门）", "finish_venue": "海德三道（深圳湾体育中心）"}]
+    },
+    {
+      "name": "2026粤港澳大湾区女子半程马拉松", "city": "广州", "start_date": "2026-01-01", "event_status": "completed",
+      "venue": "广州市增城区（具体起终点待核实）",
+      "official_url": "https://www.zc.gov.cn/zx/bmdt/qwhgdlytyj/content/post_10620445.html",
+      "source_name": "广州市增城区文化广电旅游体育局 / 增城区融媒体中心",
+      "summary": "增城政府1月1日赛后报道确认2026女子半马当天07:30举行。文中约2万人是整场参与口径，不直接填作半马项目报名上限；具体起终点暂留空。历史赛事标注为已结束。",
+      "categories": [{"name": "女子半程马拉松", "distance_km": 21.0975, "registration_status": "closed"}]
+    },
+    {
+      "name": "如山集团·2026徐闻马拉松", "city": "湛江", "start_date": "2026-01-18", "event_status": "completed",
+      "venue": "曲界镇菠萝交易市场（起点；半马终点为菠萝的海观景台）", "organizer": "徐闻县人民政府",
+      "official_url": "https://www.gd.gov.cn/zwgk/zdlyxxgkzl/gyxhd/content/post_4844933.html",
+      "source_name": "广东省人民政府 / 徐闻县人民政府",
+      "summary": "省政府1月19日赛后报道确认1月18日全马、半马举行；县政府1月8日发布会确认07:30菠萝交易市场起跑。组委会12月25日调整半马终点为菠萝的海观景台，全马终点本批未核实，不与半马混用。",
+      "additional_evidence": [
+        {"kind": "government", "url": "http://www.xuwen.gov.cn/xwyw/shgz/content/post_2132617.html", "summary": "组委会2025年12月25日调整公告：2026徐闻半马从菠萝交易市场至菠萝的海观景台，距离21.0975公里。"},
+        {"kind": "government", "url": "http://www.xuwen.gov.cn/xwyw/shgz/content/post_2136962.html", "summary": "2026年1月8日发布会确认全马与半马、合计5000人、1月18日07:30菠萝交易市场起跑，徐闻县政府主办。"}
+      ],
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "start_venue": "曲界镇菠萝交易市场", "registration_status": "closed"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "start_venue": "曲界镇菠萝交易市场", "finish_venue": "菠萝的海观景台", "registration_status": "closed"}
+      ]
+    },
+    {
+      "name": "2026湛江半程马拉松赛", "city": "湛江", "start_date": "2026-12-06", "event_status": "upcoming",
+      "venue": "湛江时代广场（起点）—湛江市体育中心（终点）",
+      "registration_start": "2026-09-28T10:00:00+08:00", "registration_end": "2026-10-28T18:00:00+08:00",
+      "official_url": "http://www.zjxs.gov.cn/zfxxgk/zjsxsqwhlytyj/content/post_2214532.html",
+      "source_name": "湛江市霞山区文化旅游体育局 / 湛江发布报名稿",
+      "summary": "霞山区官方征集公告确认2026年12月半马12000人；后续湛江发布报名稿确认12月6日07:00、时代广场至市体育中心、150元，10月28日18时报名截止。年初目录曾计划3月8日，本草稿采用后续报名公告。",
+      "additional_evidence": [{"kind": "media", "url": "https://www.sohu.com/a/1081771346_121106875", "summary": "署名湛江发布编辑部、来源湛江半程马拉松的9月28日报名稿列出12月6日、起终点、12000人、150元及报名窗口。"}],
+      "categories": [{"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 12000, "registration_fee": 150, "start_venue": "湛江时代广场（海滨大道南）", "finish_venue": "湛江市体育中心（体育北路）", "registration_status": "closed"}]
+    },
+    {
+      "name": "2026汕头马拉松", "city": "汕头", "start_date": "2026-12-20", "event_status": "upcoming",
+      "venue": "海滨路粤东信息大厦路段（起点）—金环南路（终点）", "organizer": "汕头市人民政府",
+      "registration_start": "2026-09-10T10:00:00+08:00", "registration_end": "2026-09-28T20:00:00+08:00",
+      "official_url": "https://www.stmls.cn/enroll/regulations.aspx", "evidence_kind": "organizer",
+      "source_name": "汕头马拉松官方网站竞赛规程",
+      "summary": "官网2026竞赛规程确认12月20日07:30、全马5000人及半马15000人，两项目200元；起点海滨路粤东信息大厦路段、终点金环南路。报名已结束；官网说明具体路线待认证后发布。",
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "participant_limit": 5000, "registration_fee": 200, "registration_status": "closed", "start_venue": "海滨路粤东信息大厦路段", "finish_venue": "金环南路"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 15000, "registration_fee": 200, "registration_status": "closed", "start_venue": "海滨路粤东信息大厦路段", "finish_venue": "金环南路"}
+      ]
+    },
+    {
+      "name": "农行杯·2026丹霞山马拉松赛", "city": "韶关", "start_date": "2026-12-12", "event_status": "upcoming",
+      "venue": "韶州体育中心（全马及半马起终点）",
+      "official_url": "https://www.sg.gov.cn/sgly/lyzn/jrhd/content/post_2890145.html",
+      "source_name": "韶关市人民政府 / 韶关日报",
+      "summary": "10月22日官方报道确认12月12日07:30开赛，路线起终点调整为韶州体育中心，全马42.195公里、半马21.0975公里。11月11日官方报道将报名截止列为11月15日23:59，故目前报名关闭；各项目名额尚未核实。",
+      "additional_evidence": [{"kind": "government", "url": "https://www.sg.gov.cn/sgly/lyzn/jrhd/content/post_2895586.html", "summary": "11月11日公告列出农行杯2026丹霞山马拉松名称、官方丹霞山马拉松公众号以及报名截止11月15日23:59。"}],
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "registration_status": "closed", "start_venue": "韶州体育中心", "finish_venue": "韶州体育中心"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "registration_status": "closed", "start_venue": "韶州体育中心", "finish_venue": "韶州体育中心"}
+      ]
+    },
+    {
+      "name": "2026福达揭阳马拉松", "city": "揭阳", "start_date": "2026-11-29", "event_status": "upcoming",
+      "venue": "揭阳古城潮侨坊（起点）—揭阳楼南侧（终点）",
+      "official_url": "http://www.jieyang.gov.cn/xwdt/jyxw/content/post_1052532.html",
+      "source_name": "揭阳市人民政府 / 揭阳日报",
+      "summary": "政府10月14日公告确认11月29日、潮侨坊起点至揭阳楼南侧终点，计划全马3000人半马7000人。11月18日发布会更新实际资格人数为全马2422人、半马6843人（不是报名上限）。官方信息公众号为发现揭阳。",
+      "additional_evidence": [{"kind": "government", "url": "http://www.jyrongcheng.gov.cn/sy/zjzc/zcyw/content/post_1060904.html", "summary": "11月18日第二次发布会确认11月29日开跑、审核抽签后资格9265人；本草稿名额字段保留原计划上限，不把资格人数当上限。"}],
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "participant_limit": 3000, "registration_status": "closed", "start_venue": "揭阳古城潮侨坊", "finish_venue": "揭阳楼南侧"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 7000, "registration_status": "closed", "start_venue": "揭阳古城潮侨坊", "finish_venue": "揭阳楼南侧"}
+      ]
+    },
+    {
+      "name": "人民保险·2026茂名马拉松赛", "city": "茂名", "start_date": "2026-01-18", "event_status": "completed",
+      "venue": "中国第一滩广场（起终点）", "organizer": "茂名市人民政府",
+      "official_url": "http://www.maoming.gov.cn/zwgk/mmgzlfz/sz/content/post_1576215.html",
+      "source_name": "茂名市人民政府 / 茂名日报",
+      "summary": "1月19日政府赛后报道确认1月18日在中国第一滩开跑，全马、半马两个项目及赛果。各项目计划名额未核实。另据当日赛后报道，起终点合一于中国第一滩广场。历史赛事按已结束整理。",
+      "additional_evidence": [{"kind": "media", "url": "https://cj.sina.com.cn/articles/view/5693194807/1535742370010234c6", "summary": "新浪跑步1月18日赛后报道确认两项目起终点统一为中国第一滩广场。"}],
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "registration_status": "closed"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "registration_status": "closed"}
+      ]
+    },
+    {
+      "name": "2026江门马拉松",
+      "city": "江门", "start_date": "2026-12-20", "event_status": "upcoming",
+      "venue": "五邑华侨广场（集合地点，具体检录安排以选手须知为准）",
+      "registration_start": "2026-09-07T14:00:00+08:00", "registration_end": "2026-10-31T18:00:00+08:00",
+      "official_url": "https://www.jiangmen.gov.cn/bmpd/jmswhgdlytyj/zwgk/gzdt/content/post_3548063.html",
+      "source_name": "江门市文化广电旅游体育局 / 网信江门政务稿",
+      "summary": "市体育部门官方定档公告确认12月20日；另对照网信江门政务报名稿核实07:00、全马6000人、半马12000人及报名窗口。报名公众号为江门马拉松、第一赛道，报名已结束。",
+      "additional_evidence": [{"kind": "media", "url": "https://www.thepaper.cn/newsDetail_forward_34027097", "summary": "网信江门编辑小组发布的政务报名稿列出12月20日07:00、两个项目规模、9月7日至10月31日报名、五邑华侨广场集合。"}],
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "participant_limit": 6000, "registration_status": "closed"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 12000, "registration_status": "closed"}
+      ]
+    },
+    {
+      "name": "2026肇庆马拉松",
+      "city": "肇庆", "start_date": "2026-11-29", "event_status": "upcoming",
+      "venue": "七星岩牌坊广场（起点）",
+      "official_url": "https://www.zhaoqing.gov.cn/slhwz/bmdt/content/post_3265766.html",
+      "source_name": "肇庆市人民政府 / 肇庆发布调整公告转载",
+      "summary": "政府定档公告确认11月29日、全马及半马。另据11月23日肇庆发布组委会调整公告转载，起跑由07:30提前至06:30，路线同时调整；不能沿用旧路线，项目分配名额暂留空。",
+      "additional_evidence": [{"kind": "media", "url": "https://finance.sina.com.cn/jjxw/2026-11-23/doc-iniztmty2294095.shtml", "summary": "转载肇庆发布组委会11月23日公告：11月29日06:30起跑，起点七星岩牌坊广场，路线调整为以西江沿岸为主。"}],
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195},
+        {"name": "半程马拉松", "distance_km": 21.0975}
+      ]
+    },
+    {
+      "name": "2026中山翠亨新区半程马拉松",
+      "city": "中山", "start_date": "2026-12-20", "event_status": "upcoming",
+      "venue": "翠亨新区马鞍岛海风路东口（集盒·翠亨里，起终点）",
+      "organizer": "中山市人民政府",
+      "registration_start": "2026-10-21T10:00:00+08:00", "registration_end": "2026-11-10T18:00:00+08:00",
+      "official_url": "https://www.zs.gov.cn/nlz/tpxw/content/post_2658823.html",
+      "source_name": "中山市南朗街道办事处 / 南朗发布",
+      "summary": "已人工读取2026年10月22日官方报名长图：比赛12月20日7:30，海风路东口起终点，半马21.0975公里6000人、130元。早期媒体曾报11月8日，以本正式公告为准；报名已于11月10日18时结束。",
+      "categories": [{"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 6000, "registration_fee": 130, "registration_status": "closed"}]
+    },
+    {
+      "name": "2026温氏食材云浮新兴半程马拉松",
+      "city": "云浮", "start_date": "2026-12-06", "event_status": "upcoming",
+      "venue": "新兴县惠能广场（起终点）",
+      "official_url": "https://www.yunfu.gov.cn/wgltj/zxfw/xwzx/content/post_2056260.html",
+      "source_name": "云浮市文化广电旅游体育局 / 新兴权威发布",
+      "summary": "2026年11月17日官方赛道公告确认12月6日举行，21.0975公里，起终点同为新兴县惠能广场。最终路线以实际丈量为准。",
+      "categories": [{"name": "半程马拉松", "distance_km": 21.0975}]
+    },
+    {
+      "name": "2026美的顺德半程马拉松",
+      "city": "佛山", "start_date": "2026-11-01", "event_status": "completed",
+      "venue": "顺德北滘门广场（起点）",
+      "official_url": "https://www.foshan.gov.cn/zwgk/zwdt/wqdt/sdq/content/post_7339855.html",
+      "source_name": "佛山市人民政府 / 佛山日报",
+      "summary": "2026年11月2日政府赛后报道确认11月1日在北滘门广场开跑，半程21.0975公里，1.2万名跑者。",
+      "categories": [{"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 12000, "registration_status": "closed"}]
+    },
+    {
+      "name": "2026蒙牛清远马拉松赛暨第一赛道全国高校马拉松联赛",
+      "city": "清远", "start_date": "2026-03-15", "event_status": "completed",
+      "venue": "清远市体育馆北门（起点）",
+      "official_url": "https://www.gd.gov.cn/zwgk/zdlyxxgkzl/gyxhd/content/post_4870293.html",
+      "source_name": "广东省人民政府 / 南方日报",
+      "summary": "政府赛后报道确认3月15日7时在清远市体育馆北门开跑，全马8000人、半马12000人。",
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "participant_limit": 8000, "registration_status": "closed"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 12000, "registration_status": "closed"}
+      ]
+    },
+    {
+      "name": "2026广东宏大·宏大防务连南半程马拉松",
+      "city": "清远", "start_date": "2026-03-29", "event_status": "completed",
+      "venue": "连南瑶族自治县人民政府（起点）", "organizer": "连南瑶族自治县人民政府",
+      "official_url": "https://www.liannan.gov.cn/ywdt/lndt/content/post_2132335.html",
+      "source_name": "连南瑶族自治县人民政府 / 连南发布",
+      "summary": "县政府赛后公告确认3月29日7时30分开跑，仅设半程马拉松21.0975公里，5000名跑者，由连南县政府主办。",
+      "categories": [{"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 5000, "registration_status": "closed"}]
+    },
+    {
+      "name": "万和·2026顺德容桂环岛马拉松",
+      "city": "佛山", "start_date": "2026-01-03", "event_status": "completed",
+      "venue": "顺德海骏达城广场（起点）",
+      "official_url": "https://www.foshan.gov.cn/zwgk/zwdt/wqdt/sdq/content/post_6937601.html",
+      "source_name": "佛山市人民政府 / 佛山日报",
+      "summary": "2026年1月4日政府赛后报道确认1月3日7时开跑；全马42.195公里10000人、半马21.0975公里8000人。",
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "participant_limit": 10000, "registration_status": "closed"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 8000, "registration_status": "closed"}
+      ]
+    },
+    {
+      "name": "2026阳江海陵岛马拉松",
+      "city": "阳江", "start_date": "2026-12-20", "event_status": "upcoming",
+      "official_url": "https://www.yangjiang.gov.cn/yj/ywdt/xqdt/content/post_984823.html",
+      "source_name": "阳江市人民政府 / 阳江新闻网",
+      "summary": "2026年10月4日政府报名公告确认12月20日举行，全马2000人、半马7000人，报名截至11月20日。旅控体育、RUN润跑公众号为公告所列报名渠道；起终点尚未核实。",
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "participant_limit": 2000, "registration_status": "closed"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 7000, "registration_status": "closed"}
+      ]
+    },
+    {
+      "name": "2026TCL惠州马拉松",
+      "city": "惠州", "start_date": "2026-12-27", "event_status": "upcoming",
+      "venue": "惠州体育馆（云山西路起点）—惠州奥林匹克体育场（终点）",
+      "registration_start": "2026-10-15T15:00:00+08:00", "registration_end": "2026-11-02T18:00:00+08:00",
+      "official_url": "https://www.huizhou.gov.cn/zwgk/hzsz/zwyw/content/post_5872667.html",
+      "source_name": "惠州市人民政府 / 惠州日报",
+      "summary": "2026年10月16日政府公告确认12月27日举行，全马5000人、半马11000人，两项目均从惠州体育馆到奥林匹克体育场；报名已于11月2日18时结束。官方报名公众号含惠州马拉松。",
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "participant_limit": 5000, "registration_status": "closed"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 11000, "registration_status": "closed"}
+      ]
+    },
+    {
+      "name": "2026黄埔马拉松",
+      "city": "广州", "start_date": "2026-12-27", "event_status": "upcoming",
+      "registration_start": "2026-11-06T10:00:00+08:00", "registration_end": "2026-11-16T18:00:00+08:00",
+      "official_url": "https://www.gz.gov.cn/zlgz/wlzx/wthd/content/mpost_11087565.html",
+      "source_name": "广州市人民政府 / 广州日报",
+      "summary": "2026年11月5日政府公告确认12月27日在黄埔举行，全马和半马各10000人；报名已于11月16日18时结束，官方报名渠道含广州黄埔发布公众号。起终点尚待核对。",
+      "categories": [
+        {"name": "马拉松", "distance_km": 42.195, "participant_limit": 10000, "registration_status": "closed"},
+        {"name": "半程马拉松", "distance_km": 21.0975, "participant_limit": 10000, "registration_status": "closed"}
+      ]
+    }
+  ],
+  "leads": [
+    {
+      "name": "2026中山三乡半程马拉松", "city": "中山",
+      "url": "https://zuicool.com/event/57393", "source_name": "最酷赛事目录（计划线索）",
+      "description": "年初广东29场目录转载及最酷条目列为2026年3月22日；尚未找到当期政府/主办方举办结果或变更公告，不按日期已过自动推断已完成。"
+    },
+    {
+      "name": "2026珠海马拉松", "city": "珠海",
+      "url": "https://zuicool.com/event/80085", "source_name": "最酷赛事目录（计划线索）",
+      "description": "年初目录及赛事条目列为2026年12月6日，但当前未核实正式报名或停延期公告；不能与已确认12月27日的横琴马拉松合并。"
+    },
+    {
+      "name": "2026东莞虎门半程马拉松", "city": "东莞", "start_date": "2026-12-27",
+      "url": "https://www.xkb.com.cn/articleDetail/530781", "source_name": "新快报2026年10月15日报道",
+      "description": "当期报道确认12月27日07:30、虎门公园东门起终点、半马12000人、168元；尚需从虎门太平/虎门太平文旅或运营方拿到可核实的一手公告。搜索返回的虎门政府旧文实为2023届，已排除。"
+    },
+    {
+      "name": "2026东阳光药·东莞（松山湖）马拉松", "city": "东莞",
+      "url": "https://dg.bendibao.com/yule/202598/179019.shtm", "source_name": "东莞本地宝规程转载（存在冲突）",
+      "description": "同页导语写12月6日，正文写12月21日，报名日期还存在空白；暂不填写比赛日期，需向松山湖官方或爱动时代运营方核对原规程。"
+    },
+    {
+      "name": "2026河源万绿湖马拉松", "city": "河源", "start_date": "2026-12-27",
+      "url": "https://www.sohu.com/a/1089799815_121106875", "source_name": "万绿河源在搜狐发布的定档稿",
+      "description": "已读到12月27日、全马3000人及半马7000人的定档信息；尚需核实发布账号主体、当期官方报名公告及起终点，暂保留为线索。"
+    },
+    {
+      "name": "2026梅州马拉松", "city": "梅州", "start_date": "2026-12-27",
+      "url": "https://mzrb.meizhou.cn/html/2026-10/02/content_414084.htm", "source_name": "梅州日报2026年10月2日报道",
+      "description": "日报报道12月27日举行、全马3000人半马9000人。已检查原赛事运营官网仍显示2024届，不能据旧官网确认2026届；待补当前主办方一手公告。"
+    }
+  ],
+  "nearby_updates": [
+    {
+      "event_id": "a3de6239-75f9-4279-8f4a-67bc755c0494",
+      "event_name": "2026深圳马拉松",
+      "places": [
+        {
+          "kind": "hotel", "anchor": "start", "name": "深圳四季酒店",
+          "address": "深圳市福田区福华三路138号",
+          "source_url": "https://www.fourseasons.com/shenzhen/getting-here/",
+          "note": "官方位置页确认地址，并称距市民中心约10分钟车程。不是紧邻检录入口的住宿；赛事封路、步行路线、房态和价格均需另行核实。"
+        },
+        {
+          "kind": "food", "anchor": "start", "name": "卓粤轩（深圳四季酒店）",
+          "address": "深圳市福田区福华三路138号，深圳四季酒店内",
+          "source_url": "https://www.fourseasons.com/zh/shenzhen/dining/",
+          "note": "四季官方中文餐饮页列出卓粤轩，提供粤菜及手工点心。酒店官方位置页称距市民中心约10分钟车程；营业、预约、价格和比赛当天到达方式请另行确认。"
+        },
+        {
+          "kind": "hotel", "anchor": "finish", "name": "深圳前海华侨城JW万豪酒店",
+          "address": "深圳市宝安区新安街道宝兴路8号",
+          "source_url": "https://www.baoan.gov.cn/en/life/hotels/content/post_3615886.html",
+          "note": "宝安政府酒店目录（页面更新2026年9月10日）确认酒店名称、地址及电话。作为宝安终点区域的住宿线索供审查，距海滨广场的步行距离和赛事日房价未核实。"
+        }
+      ]
+    },
+    {
+      "event_id": "85349119-f26b-493f-9028-5dbe2cb279f5",
+      "event_name": "2026广汽丰田广州马拉松赛",
+      "places": [
+        {
+          "kind": "hotel", "anchor": "start", "name": "广州粤海喜来登酒店",
+          "address": "广州市天河区天河路208号（体育西路与天河路交汇处）",
+          "source_url": "https://www.marriott.com.cn/hotels/travel/cansi-sheraton-guangzhou-hotel/",
+          "note": "万豪官网确认地址；官方体验页将酒店描述为靠近天河体育中心。与比赛检录入口的步行距离、赛事日房态和价格需另行确认。"
+        },
+        {
+          "kind": "food", "anchor": "start", "name": "采悦轩中餐厅（广州粤海喜来登酒店）",
+          "address": "广州市天河区天河路208号，广州粤海喜来登酒店内",
+          "source_url": "https://www.marriott.com/en-us/hotels/cansi-sheraton-guangzhou-hotel/dining/",
+          "note": "万豪官方餐饮页列出 Yue Chinese Restaurant，提供粤菜及点心；中文酒店官网列名采悦轩。营业及预约请以餐厅确认为准，价格尚未核实。"
+        }
+      ]
+    }
+  ]
+}

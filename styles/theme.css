@@ -1,0 +1,244 @@
+/* ============================================================
+   跑迹 RunTrace · 设计令牌与通用样式
+   基准：390 逻辑像素（750rpx）。所有间距/字号使用 rpx，
+   320 宽时自动等比收窄，430 宽时等比放大。
+   ============================================================ */
+
+page {
+  /* 颜色 */
+  --rt-bg: #F6F4ED;
+  --rt-surface: #FFFEF9;
+  --rt-ink: #223F40;
+  --rt-primary: #237B65;
+  --rt-muted: #61736C;
+  --rt-tint: #E9EDE2;
+  --rt-line: #E0E4D8;
+  --rt-gold: #946B35;
+  --rt-gold-bg: #F4EDDD;
+  --rt-cover: #223F40;
+  --rt-cover-text: #FFFEF9;
+  --rt-cover-sub: #D2DFCC;
+
+  /* 兼容旧页面变量（保留，逐步迁移） */
+  --rt-background: #F6F4ED;
+  --rt-foreground: #223F40;
+  --rt-green: #237B65;
+  --rt-border: #E0E4D8;
+  --rt-radius: 33rpx;
+
+  background-color: #F6F4ED;
+  color: #223F40;
+  font-size: 28rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'HarmonyOS Sans SC', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 状态栏占位：吸顶并覆盖滚动内容，避免文字滚到状态栏下面 */
+.rt-statusbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  width: 100%;
+  background-color: #F6F4ED;
+}
+
+/* ---------- 页面骨架 ---------- */
+.rt-page {
+  min-height: 100vh;
+  background-color: #F6F4ED;
+  color: #223F40;
+  box-sizing: border-box;
+  /* 原生 tabBar 高度 + 安全区，避免内容被遮挡 */
+  padding-bottom: calc(120rpx + env(safe-area-inset-bottom));
+}
+
+.rt-page--plain {
+  padding-bottom: 0;
+}
+
+.rt-pad {
+  padding-left: 42rpx;
+  padding-right: 42rpx;
+}
+
+.rt-statusbar {
+  width: 100%;
+}
+
+/* ---------- 字体层级 ---------- */
+.rt-serif {
+  font-family: 'Songti SC', 'STSong', 'Source Han Serif SC', 'Noto Serif CJK SC',
+    'Noto Serif SC', 'SimSun', serif;
+}
+
+.rt-eyebrow {
+  font-size: 21rpx;
+  line-height: 1.5;
+  letter-spacing: 2.5rpx;
+  font-weight: 600;
+  color: #237B65;
+  text-transform: uppercase;
+}
+
+.rt-title {
+  font-size: 58rpx;
+  line-height: 1.45;
+  font-weight: 500;
+  color: #223F40;
+  letter-spacing: 1rpx;
+}
+
+.rt-sub {
+  font-size: 27rpx;
+  line-height: 1.7;
+  color: #61736C;
+}
+
+.rt-section-title {
+  font-size: 33rpx;
+  font-weight: 600;
+  color: #223F40;
+  letter-spacing: 1rpx;
+}
+
+.rt-meta {
+  font-size: 23rpx;
+  line-height: 1.6;
+  color: #61736C;
+}
+
+.rt-num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+/* ---------- 通用布局 ---------- */
+.rt-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.rt-between {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rt-grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.rt-hair {
+  height: 1px;
+  background-color: #E0E4D8;
+  transform: scaleY(0.7);
+}
+
+/* ---------- 卡片 / 标签 / 按钮 ---------- */
+.rt-card {
+  background-color: #FFFEF9;
+  border: 1px solid #E0E4D8;
+  border-radius: 33rpx;
+  box-sizing: border-box;
+}
+
+.rt-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 5rpx 14rpx;
+  border-radius: 11rpx;
+  background-color: #E9EDE2;
+  color: #237B65;
+  font-size: 21rpx;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.rt-tag--gold {
+  background-color: #F4EDDD;
+  color: #946B35;
+}
+
+.rt-tag--line {
+  background-color: transparent;
+  border: 1px solid #E0E4D8;
+  color: #61736C;
+}
+
+.rt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 88rpx;
+  padding: 0 34rpx;
+  border-radius: 19rpx;
+  background-color: #237B65;
+  color: #FFFEF9;
+  font-size: 27rpx;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.rt-btn--light {
+  background-color: #E9EDE2;
+  color: #223F40;
+}
+
+.rt-btn--ghost {
+  background-color: transparent;
+  border: 1px solid #E0E4D8;
+  color: #223F40;
+}
+
+.rt-btn--sm {
+  height: 64rpx;
+  padding: 0 24rpx;
+  border-radius: 15rpx;
+  font-size: 24rpx;
+}
+
+.rt-iconbtn {
+  width: 64rpx;
+  height: 64rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.rt-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 25rpx;
+  color: #61736C;
+  line-height: 1.5;
+}
+
+.rt-link--accent {
+  color: #237B65;
+}
+
+.rt-tap {
+  transition: opacity 0.15s ease;
+}
+
+.rt-tap:active {
+  opacity: 0.62;
+}
+
+/* 文本省略 */
+.rt-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.rt-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}

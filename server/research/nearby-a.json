@@ -1,0 +1,266 @@
+[
+  {
+    "event_id": "a3de6239-75f9-4279-8f4a-67bc755c0494",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "市民中心站（地铁2号线/8号线/4号线）",
+        "category_name": "地铁站",
+        "address": "深圳市福田区深南大道与金田路交汇处（市民中心站，E、F口临深南大道）",
+        "source_url": "https://www.metroman.cn/cities/shenzhen/stations/civic-center/guide",
+        "note": "2号线/8号线与4号线换乘站，E口出深南大道即为市民广场，是离起跑集结区最近的地铁口。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "深圳福田香格里拉大酒店",
+        "category_name": "五星级酒店",
+        "address": "深圳市福田区益田路4088号",
+        "source_url": "https://mjt.dushiquan.net/shenzhen/station_3829/zb/11.html",
+        "note": "页面列为市民中心站周边酒店，福田中心区，赛事期间房源紧张建议提前订。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "尊宝比萨（市民中心店）",
+        "category_name": "快餐/披萨",
+        "address": "深圳市福田区福中三路市民中心地铁站负一层物业区A-8商铺A26",
+        "source_url": "https://mjt.dushiquan.net/shenzhen/station_3829/zb/1.html",
+        "note": "就在市民中心站负一层，赛前存包、赛后补给都不必离开地铁站。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "深圳博物馆",
+        "category_name": "博物馆",
+        "address": "广东省深圳市福田区福中路市民中心A区东门",
+        "source_url": "https://mjt.dushiquan.net/shenzhen/station_3829/zb/4.html",
+        "note": "出口B直达，紧邻市民中心起跑区，赛后可顺路参观。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "finish",
+        "name": "宝华站（地铁5号线）",
+        "category_name": "地铁站",
+        "address": "深圳市宝安区海秀路（5号线宝华站）",
+        "source_url": "https://www.metroman.cn/cities/shenzhen/stations/baohua/guide",
+        "note": "C口出口即海秀路西侧、海滨广场，是终点疏散最直接的地铁口，C口有无障碍电梯。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "深圳前海华侨城JW万豪酒店",
+        "category_name": "五星级酒店",
+        "address": "深圳市宝安区（与宝安区政府、宝安图书馆、宝安体育馆毗邻）",
+        "source_url": "https://sz.city8.com/transport/85j1eu70byk9b056c1",
+        "note": "页面列为海滨广场周边酒店并注明与宝安图书馆、宝安体育馆毗邻，终点散场后可步行回房。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "兴记烧腊快餐（荣超店）",
+        "category_name": "快餐/烧腊",
+        "address": "深圳市宝安区海滨广场周边（荣超滨海大厦一带）",
+        "source_url": "https://sz.city8.com/transport/85j1eu70byk9b056c1",
+        "note": "页面列为海滨广场周边餐饮，快餐出餐快，适合完赛后先补一顿。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "滨海文化公园（欢乐港湾）",
+        "category_name": "滨海公园/文旅街区",
+        "address": "深圳市宝安区海天路与宝华路交汇处",
+        "source_url": "https://static.nfnews.com/content/202501/22/c10461620.html",
+        "note": "含「湾区之光」摩天轮与东岸、西岸滨海商业街区，终点海滨广场赛后顺路逛。"
+      }
+    ]
+  },
+  {
+    "event_id": "da853850-decd-4792-b4dd-42179d572e58",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "松山湖候机楼（公交站）",
+        "category_name": "机场/高铁接驳点",
+        "address": "东莞市松山湖园区红棉路一带（松山湖候机楼公交站）",
+        "source_url": "https://dg.city8.com/transport/85j1sa70jyu4b2a1b3_address",
+        "note": "红棉路起终点旁边的城市候机楼站，页面注明有至深圳北站的配客点，外地跑者可在此换乘。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "图书馆（公交站）",
+        "category_name": "公交站（306/337/351路）",
+        "address": "东莞市松山湖园区红棉路（图书馆公交站）",
+        "distance_m": 222,
+        "source_url": "https://m.jiwu.com/dongguan/jiaotong/1555530.html",
+        "note": "距礼宾路与红棉路交汇处约222米，306/337/351路停靠，是离红棉路最近的一批公交站。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "东莞松山湖凯悦酒店",
+        "category_name": "五星级酒店",
+        "address": "东莞市松山湖园区",
+        "source_url": "https://dg.city8.com/transport/85j1sa70jyu4b2a1b3_address",
+        "note": "页面列为红棉路周边酒店；起终点同址，赛后回酒店最快。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "八方精选酒店（东莞松山湖景区店）",
+        "category_name": "连锁酒店",
+        "address": "东莞市松山湖园区",
+        "source_url": "https://dg.city8.com/transport/85j1sa70jyu4b2a1b3_address",
+        "note": "页面称紧靠建设中的地铁1号线松山湖站、至梦幻百花洲300米，并提供景区与候机楼免费接送。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "银丰逸居餐厅",
+        "category_name": "酒店餐厅",
+        "address": "东莞市松山湖园区红棉路（银丰逸居酒店）",
+        "source_url": "https://dg.city8.com/transport/85j1sa70jyu4b2a1b3_address",
+        "note": "页面列为红棉路周边餐饮，位于银丰逸居酒店内，赛前碳水晚餐就近解决。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "品鲜私房小厨",
+        "category_name": "私房菜",
+        "address": "东莞市松山湖园区红棉路一带",
+        "source_url": "https://dg.city8.com/transport/85j1sa70jyu4b2a1b3_address",
+        "note": "页面列为红棉路周边餐饮，小馆座位少，赛前一晚建议提前订位。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "松湖烟雨",
+        "category_name": "滨湖景区/绿道",
+        "address": "东莞市松山湖园区",
+        "source_url": "https://dg.city8.com/transport/85j1sa70jyu4b2a1b3_address",
+        "note": "松山湖经典滨湖绿道，页面在酒店接送说明中提及，适合赛前适应跑与赛后放松。"
+      }
+    ]
+  },
+  {
+    "event_id": "362192c8-2e1e-4a43-bc35-7563b3afb7eb",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "百合花城（公交站）",
+        "category_name": "公交站",
+        "address": "云浮市新兴县惠能北路辅路一带（百合花城公交站）",
+        "source_url": "https://yf.city8.com/cater/845emz70f899bf6827",
+        "note": "惠能广场北侧公交站，可换乘稔东水皮村/坝塘/布冷支线往新兴汽车站。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "新兴七彩虹度假主题酒店",
+        "category_name": "主题酒店",
+        "address": "云浮市新兴县百合山公园脚下（毗邻惠能纪念广场）",
+        "source_url": "https://yf.city8.com/education/845glj70f7yfbec517",
+        "note": "页面称位于百合山公园脚下、毗邻慧能纪念广场（五馆一中心），到高速口约8分钟。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "明意禅素",
+        "category_name": "素食中餐厅",
+        "address": "云浮市新兴县广兴大道东紫荆雅苑一区东侧约30米",
+        "source_url": "https://yf.city8.com/cater/845e4g70f4t6bbc208",
+        "note": "中式素食馆，靠近百合花城与紫荆雅苑公交站，赛前想吃清淡可选这里。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "泰莱Thai Rai（新兴店）",
+        "category_name": "泰式餐厅",
+        "address": "广东省云浮市新兴县百合花城小区商铺1层19-1号",
+        "source_url": "https://yf.city8.com/cater/845emz70f899bf6827",
+        "note": "百合花城小区临街商铺，靠近惠能北路辅路，离起终点广场很近。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "金台山智慧公园",
+        "category_name": "生态森林公园",
+        "address": "云浮市新兴县县城西南部",
+        "source_url": "https://zhuanti.mct.gov.cn/guangdong_detail/341.html",
+        "note": "文旅线路第二站，含金台寺、山根水库与矿坑探险公园，赛后可徒步。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "惠能广场",
+        "category_name": "城市文化广场（起终点）",
+        "address": "云浮市新兴县惠能广场（赛事起终点）",
+        "source_url": "https://zhuanti.mct.gov.cn/guangdong_detail/341.html",
+        "note": "页面写明占地约11万㎡，由牌坊、中轴廊、清净湖、五叶桥与惠能纪念堂组成，赛前可先熟悉场地。"
+      }
+    ]
+  },
+  {
+    "event_id": "05dc7fc9-4298-43eb-9cf0-1dab649a99aa",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "时代广场公交站",
+        "category_name": "公交站（1/12/21/44路）",
+        "address": "湛江市霞山区（靠近民治路、青岛路、延安路、解放东路）",
+        "source_url": "https://zhanjiang.city8.com/transport/82914q6f4cxobc84ef",
+        "note": "起点时代广场旁公交站，1/12/21/44路停靠；44路同时经终点体育中心站。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "湛江金港商务宾馆",
+        "category_name": "商务宾馆",
+        "address": "湛江市霞山区延安路（霞山分站旁）",
+        "source_url": "https://zhanjiang.city8.com/transport/82914q6f4cxobc84ef_around",
+        "note": "页面标注位于延安路、霞山分站旁，属时代广场起点周边住宿带。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "海滨公园",
+        "category_name": "城市公园",
+        "address": "湛江市霞山区海滨大道南1路4号",
+        "source_url": "https://ctrip.city8.com/zhanjiang/scope/8292hw6f4erobf4460",
+        "note": "全天开放（00:00-24:00），就在海滨大道南起点一侧，赛后沿海边散步。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "finish",
+        "name": "体育中心公交站",
+        "category_name": "公交站（10/11/11K/12/16/38/41/44路）",
+        "address": "湛江市赤坎区（靠近体育北路、北海路、人民大道北、体育南路）",
+        "source_url": "https://zhanjiang.city8.com/transport/828c4v6f5lgib9aee1",
+        "note": "终点湛江市体育中心旁公交站，10/11/11K/12/16/38/41/44路停靠，另有「湛江体育中心正门」站。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "湛江兆源商务酒店",
+        "category_name": "商务酒店",
+        "address": "湛江市赤坎区人民大道北与康强路交叉口",
+        "source_url": "https://zhanjiang.city8.com/transport/828c4v6f5lgib9aee1",
+        "note": "页面称毗邻汽车城、体育中心与南国公园，距海田汽车站约3分钟车程。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "悦汇味",
+        "category_name": "中餐厅",
+        "address": "湛江市赤坎区体育北路君临世纪",
+        "source_url": "https://zhanjiang.city8.com/cater/828d5k6f5p5sbc6d34",
+        "note": "体育北路君临世纪临街，靠近湛江体育中心正门公交站，完赛后可就近吃饭。"
+      }
+    ]
+  }
+]

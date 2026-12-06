@@ -1,0 +1,331 @@
+{
+  "fetched_at": "2026-11-26",
+  "official_total_cn": 492,
+  "official_total_gd": 29,
+  "a_class_count": 17,
+  "catalog_items": [
+    {
+      "name": "2026粤港澳大湾区女子半程马拉松",
+      "city": "广州",
+      "date": "2026-01-01",
+      "project": "半程马拉松",
+      "cert": "B",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026顺德容桂环岛马拉松",
+      "city": "佛山 · 顺德区容桂街道",
+      "date": "2026-01-03",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026徐闻马拉松",
+      "city": "湛江 · 徐闻县",
+      "date": "2026-01-18",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "B",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026茂名马拉松",
+      "city": "茂名",
+      "date": "2026-01-18",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "B",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026湛江半程马拉松",
+      "city": "湛江",
+      "date": "2026-12-06",
+      "catalog_date": "2026-03-08",
+      "project": "半程马拉松",
+      "cert": "C",
+      "note": "目录列 3 月 8 日；据网易号报道改至 12 月 6 日举办，中国马拉松平台亦列 12-06。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026清远马拉松",
+      "city": "清远",
+      "date": "2026-03-15",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026中山三乡半程马拉松",
+      "city": "中山 · 三乡镇",
+      "date": "2026-03-22",
+      "project": "半程马拉松",
+      "cert": "C",
+      "note": "目录列 3 月 22 日；网易号 2026-10-30 报道该赛事今年未举办、亦无后续消息。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026连南半程马拉松",
+      "city": "清远 · 连南瑶族自治县",
+      "date": "2026-03-29",
+      "project": "半程马拉松",
+      "cert": "A",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026顺德半程马拉松",
+      "city": "佛山 · 顺德区",
+      "date": "2026-11-01",
+      "catalog_date": "2026-11-08",
+      "project": "半程马拉松",
+      "cert": "A",
+      "note": "目录列 11 月 8 日；实际于 11 月 1 日举办。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026中山翠亨新区半程马拉松",
+      "city": "中山 · 翠亨新区",
+      "date": "2026-12-20",
+      "catalog_date": "2026-11-08",
+      "project": "半程马拉松",
+      "cert": "C",
+      "note": "目录列 11 月 8 日；官方宣布延至 12 月 20 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026佛山市环两江稻田马拉松",
+      "city": "佛山 · 高明区",
+      "date": "2026-11-22",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "B",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026云浮新兴半程马拉松",
+      "city": "云浮 · 新兴县",
+      "date": "2026-12-06",
+      "catalog_date": "2026-11-22",
+      "project": "半程马拉松",
+      "cert": "A",
+      "note": "目录列 11 月 22 日；实际改至 12 月 6 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026阳江海陵岛马拉松",
+      "city": "阳江 · 海陵岛",
+      "date": "2026-12-20",
+      "catalog_date": "2026-11-29",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "note": "目录列 11 月 29 日；实际改至 12 月 20 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026惠州马拉松",
+      "city": "惠州",
+      "date": "2026-12-27",
+      "catalog_date": "2026-11-29",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "note": "目录列 11 月 29 日（组委会曾称暂定该日），实际改至 12 月 27 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026东莞松山湖马拉松",
+      "city": "东莞 · 松山湖",
+      "date": "2026-12-06",
+      "catalog_date": "2026-11",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "C",
+      "note": "目录只列 11 月；已公布举办日为 12 月 6 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "http://ssl.dg.gov.cn/ywb/news/news/content/post_4591138.html"]
+    },
+    {
+      "name": "2026虎门半程马拉松",
+      "city": "东莞 · 虎门镇",
+      "date": "2026-12-27",
+      "catalog_date": "2026-11",
+      "project": "半程马拉松",
+      "cert": "A",
+      "note": "目录只列 11 月；已公布举办日为 12 月 27 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.xkb.com.cn/articleDetail/530781"]
+    },
+    {
+      "name": "2026肇庆马拉松",
+      "city": "肇庆",
+      "date": "2026-11-29",
+      "catalog_date": "2026-11",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "note": "目录只列 11 月；已公布举办日为 11 月 29 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026揭阳马拉松",
+      "city": "揭阳",
+      "date": "2026-11-29",
+      "catalog_date": "2026-11",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "C",
+      "note": "目录只列 11 月；已公布举办日为 11 月 29 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026珠海马拉松",
+      "city": "珠海",
+      "date": "2026-12-06",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "B",
+      "note": "目录列 12 月 6 日；截至 2026-11-26 未见报名或组委会公告（网易号称“名录中尚没动静”）。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026广州马拉松",
+      "city": "广州",
+      "date": "2026-12-20",
+      "project": "全程马拉松",
+      "cert": "A",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026深圳南山半程马拉松",
+      "city": "深圳 · 南山区",
+      "date": "2026-12-20",
+      "project": "半程马拉松",
+      "cert": "A",
+      "note": "目录列 12 月 20 日；截至 2026-11-26 未见报名或组委会公告。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026横琴马拉松",
+      "city": "珠海 · 横琴粤澳深度合作区",
+      "date": "2026-12-27",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026河源万绿湖马拉松",
+      "city": "河源",
+      "date": "2026-12-27",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "B",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.sohu.com/a/1089799815_121106875"]
+    },
+    {
+      "name": "2026梅州马拉松",
+      "city": "梅州",
+      "date": "2026-12-27",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026江门马拉松",
+      "city": "江门",
+      "date": "2026-12-20",
+      "catalog_date": "2026-12",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "note": "目录只列 12 月；已公布举办日为 12 月 20 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026黄埔马拉松",
+      "city": "广州 · 黄埔区",
+      "date": "2026-12-27",
+      "catalog_date": "2026-12",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "note": "目录只列 12 月；已公布举办日为 12 月 27 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html"]
+    },
+    {
+      "name": "2026丹霞山马拉松",
+      "city": "韶关",
+      "date": "2026-12-12",
+      "catalog_date": "2026-12",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "C",
+      "note": "目录只列 12 月；已公布举办日为 12 月 12 日（避开 12 月 13 日国家公祭日）。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026深圳马拉松",
+      "city": "深圳",
+      "date": "2026-12-06",
+      "catalog_date": "2026-12",
+      "project": "全程马拉松",
+      "cert": "A",
+      "note": "目录只列 12 月；已公布举办日为 12 月 6 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    },
+    {
+      "name": "2026汕头马拉松",
+      "city": "汕头",
+      "date": "2026-12-20",
+      "catalog_date": "2026-12",
+      "project": "全程马拉松 / 半程马拉松",
+      "cert": "A",
+      "note": "目录只列 12 月；已公布举办日为 12 月 20 日。",
+      "sources": ["https://www.sohu.com/a/972217626_100071965", "http://enpao.com/p/72.html", "https://www.163.com/dy/article/LAGG3BB00529W25G.html"]
+    }
+  ],
+  "unverified_gap": "29 场的『田协原始附件』没拿到：田协 2025-12-19 通知《关于公布2026年马拉松赛事目录的通知》的附件（xlsx/pdf）无法获取——田协官网马拉松公告列表未索引该条、公众号『中国马拉松平台』原文跳『环境异常/去验证』验证码页、中国马拉松官网 runchina.org.cn 为 SPA＋阿里云验证码（均未绕过）。现有 29 行名单来自两家独立媒体转载（搜狐『马拉松报名网』2026-01-04、恩跑网 2026-01-20），两表逐字一致，且与官方口径的构成吻合（全国 492＝A254/B67/C171 见国家体育总局网站转载贵州省体育局稿；广东 29＝17A/6B/6C 见南方+转新快报、网易号『江湖马拉松』），因此按『媒体转载、可交叉验证』收录，但严格说非一手。另：catalog_date 为目录原文（7 场只到月份，4 场为月内日期），date 为截至 2026-11-26 已知举办日并逐条注在 note；中国马拉松平台 chinamarathon.com 仅作第三方聚合交叉核对，不作认证等级依据。",
+  "sources": [
+    {
+      "url": "https://www.sohu.com/a/972217626_100071965",
+      "kind": "media",
+      "claim": "《2026广东省马拉松赛事目录》全表 29 行，含赛事名称、比赛时间、设项、类别 A/B/C；文中写明『根据目录所示』。"
+    },
+    {
+      "url": "http://enpao.com/p/72.html",
+      "kind": "media",
+      "claim": "《2026广东各地马拉松一览表》同一 29 行表，逐字与搜狐表一致，标注『由恩跑网编辑整理』。"
+    },
+    {
+      "url": "https://www.sport.gov.cn:8443/n315/n20066836/c29312946/content.html",
+      "kind": "official",
+      "claim": "国家体育总局网站（贵州省体育局供稿）确认 2026 年全国 492 场，A 类 254、B 类 67、C 类 171；但只附贵州名单，无广东表。"
+    },
+    {
+      "url": "https://static.nfnews.com/content/202601/05/c12052847.html",
+      "kind": "media",
+      "claim": "南方+ 转新快报：广东 29 场、其中 17 场 A 类，并列出 17 个 A 类赛事名称（与上表 A 类一一对应）。"
+    },
+    {
+      "url": "https://www.163.com/dy/article/LAGG3BB00529W25G.html",
+      "kind": "media",
+      "claim": "网易号『江湖马拉松』2026-10-30：广东 29 场＝17A/6B/6C，1 月 4 场、3 月 4 场、11 月 10 场、12 月 11 场；并记载翠亨改 12-20、湛江改 12-06、三乡未办及各周末排期。"
+    },
+    {
+      "url": "https://www.athletics.org.cn/bulletin/marathon/list_3128_2.html",
+      "kind": "official",
+      "claim": "中国田协马拉松公告列表：2025-12-01 至 2025-12-25 区间无《关于公布2026年马拉松赛事目录的通知》，即目录附件未在官网公开取得（反证/卡点记录）。"
+    },
+    {
+      "url": "https://www.runchina.org.cn/",
+      "kind": "official",
+      "claim": "中国马拉松官网：赛事与公告数据由前端接口加载，页面含阿里云验证码配置，未登录/未过验证情况下取不到目录数据（卡点记录）。"
+    },
+    {
+      "url": "https://chinamarathon.com",
+      "kind": "media",
+      "claim": "第三方聚合平台：可用于交叉核对日期与地点（如松山湖 12-06、虎门 12-27、丹霞山 12-12、汕头 12-20），仅为聚合，非官方来源、无认证等级。"
+    },
+    {
+      "url": "http://ssl.dg.gov.cn/ywb/news/news/content/post_4591138.html",
+      "kind": "official",
+      "claim": "东莞松山湖管委会：2026 东莞（松山湖）马拉松定档 12 月 6 日（补充目录只写『11 月』的日期）。"
+    },
+    {
+      "url": "https://www.xkb.com.cn/articleDetail/530781",
+      "kind": "media",
+      "claim": "新快报 2026-10-15：2026 虎门半程马拉松 12 月 27 日举办（补充目录只写『11 月』的日期）。"
+    },
+    {
+      "url": "https://www.sohu.com/a/1089799815_121106875",
+      "kind": "media",
+      "claim": "『万绿河源』搜狐号：2026 河源万绿湖马拉松定档 12 月 27 日。"
+    }
+  ]
+}

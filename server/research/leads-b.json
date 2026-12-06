@@ -1,0 +1,114 @@
+[
+  {
+    "lead": "东莞松山湖",
+    "verdict": "publishable",
+    "reason": "松山湖高新区管委会官网（政府站）确认 2026-12-06 07:00 举办，组委会报名稿（东莞阳光网/东莞时间网转载）给出全马5000人、半马10000人、均188元、报名9/28 16:00–10/25 16:00，起终点有央广网报道佐证。",
+    "name": "2026东阳光药·东莞（松山湖）马拉松",
+    "year": 2026,
+    "city": "东莞",
+    "start_date": "2026-12-06",
+    "event_status": "upcoming",
+    "categories": [
+      {"name": "马拉松", "distance_km": 42.195, "registration_fee": 188, "participant_limit": 5000},
+      {"name": "半程马拉松", "distance_km": 21.0975, "registration_fee": 188, "participant_limit": 10000}
+    ],
+    "start_point": "红棉路（创新科技园北门）",
+    "end_point": "红棉路（创新科技园北门）",
+    "registration_start": "2026-09-28 16:00",
+    "registration_end": "2026-10-25 16:00",
+    "official_url": null,
+    "sources": [
+      {"url": "http://ssl.dg.gov.cn/ywb/news/news/content/post_4591138.html", "type": "official_site", "published": "2026-09-30", "claim": "start_date（12月6日7:00开跑）、地点东莞松山湖、设全马42.195与半马两项目、9月28日开启报名——东莞松山湖高新技术产业开发区管委会官网英文站"},
+      {"url": "https://appzdg.sun0769.com/wap/article/index/911800", "type": "media", "published": "2026-09-28", "claim": "categories 规模（全马5000/半马10000）、registration_fee 188元/人、registration_start/end（9/28 16:00–10/25 16:00）、抽签11月上旬、主办承办运营名单、报名渠道（“东莞松山湖马拉松”公众号）"},
+      {"url": "https://pub.timedg.com/a/2026-10/20/AP6ad6ff71e4b0fee715438299.html", "type": "media", "published": "2026-10-20", "claim": "报名仍在进行、188元/人、抽签11月上旬、官方信息发布渠道为“东莞松山湖马拉松”微信公众号（含《竞赛规程》《报名须知》）"},
+      {"url": "https://www.cnr.cn/gd/meiliguangdong/20261124/t20261124_527881674.shtml", "type": "media", "published": "2026-11-24", "claim": "start_point/end_point（全马、半马均为红棉路创新科技园北门起终点）、半马21.0975km"}
+    ],
+    "gaps": [
+      "未找到独立赛事官网，official_url 置 null：官方信息主要经“东莞松山湖马拉松”微信公众号与松山湖管委会官网发布，前者的《竞赛规程》《报名须知》原文未能打开（微信文章需验证）。",
+      "关门时间、补给站、完赛奖牌等竞赛规程细节未取到（zuicool 上的规程正文全部是图片，无法解析文字）。",
+      "起终点来自 11-24 报道，系丈量后口径；报名稿明确写“请以丈量后最终发布的路线图为准”，路线细节仍可能微调。",
+      "抽签结果已公布（有转载稿），但未取得官方中签公告原文，故未写入任何“中签人数”字段。"
+    ],
+    "conflicts": [
+      "赛事名称口径不一：政府稿写“2026 Dongguan (Songshan Lake) Marathon”，国内稿一律带冠名“2026东阳光药·东莞（松山湖）马拉松”——同一赛事，冠名以组委会稿为准。",
+      "本项目实际含全马，不宜再按“松山湖科学城半程马拉松”旧称建条目；报名渠道公众号仍叫“松山湖科学城半程马拉松”，属历史命名遗留。"
+    ]
+  },
+  {
+    "lead": "河源",
+    "verdict": "publishable",
+    "reason": "河源日报引市文广旅体局确认 12月27日 07:30、总规模1万人（全马3000/半马7000）、田协B类，南方+ 11-18 稿给出起终点（河源市体育馆）与费用，另有市文广旅体局作为采购人的政府采购公告佐证赛事落地；但报名截止存在 11/15 与 11/30 两个口径。",
+    "name": "2026河源万绿湖马拉松",
+    "year": 2026,
+    "city": "河源",
+    "start_date": "2026-12-27",
+    "event_status": "upcoming",
+    "categories": [
+      {"name": "马拉松", "distance_km": 42.195, "registration_fee": 180, "participant_limit": 3000},
+      {"name": "半程马拉松", "distance_km": 21.0975, "registration_fee": 150, "participant_limit": 7000}
+    ],
+    "start_point": "河源市体育馆（源城区）",
+    "end_point": "河源市体育馆（源城区）",
+    "registration_start": "2026-10-26 16:00",
+    "registration_end": "2026-11-30 18:00",
+    "official_url": null,
+    "sources": [
+      {"url": "http://www.hyrbnews.cn/xinwen/shehui/content/2026-10/21/content_361457.html", "type": "media", "published": "2026-10-21", "claim": "start_date（12月27日鸣枪）、categories 规模（全马42.195km 3000人/半马21.0975km 7000人，总1万人）、中国田协B类认证——河源日报，消息源为市文广旅体局"},
+      {"url": "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202609/t20260929_27414656.htm", "type": "official_notice", "published": "2026-09-29", "claim": "赛事真实存在且由官方主办：采购人“河源市文化广电旅游体育局”、项目名“2026河源万绿湖马拉松赛事服务项目”、预算200万元、合同期至赛事成功举办（中国政府采购网，财政部指定发布媒体）"},
+      {"url": "http://www.hyrbnews.cn/xinwen/shehui/content/2026-10/28/content_361711.html", "type": "media", "published": "2026-10-28", "claim": "registration_end 早期口径（11月15日17时截止）、抽签11月23日公布、超额抽签——河源日报引市文广旅体局（与后期口径冲突，见 conflicts）"},
+      {"url": "https://www.nfnews.com/content/834pwVV73d.html", "type": "media", "published": "2026-11-18", "claim": "start_point/end_point（“起终点均设在河源市体育馆”）、registration_start/end 现口径（10月26日16:00–11月30日18:00）、registration_fee（全马180/半马150）、07:30、赛道爬升40余米、报名资格（全马20周岁、半马18周岁）、超额抽签"},
+      {"url": "https://chinamarathon.com/events/37587", "type": "media", "published": "2026-11", "claim": "报名“即日起—11月30日开放预报名及缴费…12月上旬公布抽签结果”，与南方+ 的11/30口径一致（第三方赛事平台，非官方）"},
+      {"url": "http://www.gd-jyzb.com/zbggxq.html?newsid=6677435", "type": "official_notice", "published": "2026-10-13", "claim": "运营方：广州双鱼体育文化发展有限公司（联合体成员：广州悦跑信息科技有限公司），成交金额约229.60万元——赛事服务项目结果公告"}
+    ],
+    "gaps": [
+      "未找到河源市政府/市文广旅体局官网上的当届赛事公告页（该局信息公开栏目未见 2026 河马新闻稿），官方口径只能通过河源日报、政府采购公告间接获得。",
+      "报名截止“延期”没有官方公告原文：微信公众号“2026河源万绿湖马拉松”的延期通知被微信 CAPTCHA 拦截，无法打开。",
+      "官方报名页（zuicool 报名页）仍写着“10月26日16:00–11月15日、抽签11月23日公布”，未同步更新，所以 registration_end 采用较晚且被两家来源支持的 11/30，但保留冲突。",
+      "关门时间、各公里点关门时刻、起终点功能区布置未取到。"
+    ],
+    "conflicts": [
+      "报名截止：河源日报 2026-10-28（引市文广旅体局）为 11月15日17:00；南方+ 2026-11-18 与 chinamarathon 赛事页为 11月30日18:00。前者早于后者近三周，判断为报名延期，但无官方延期公告可证。",
+      "抽签公布时间：河源日报 10-28 为 11月23日；chinamarathon 为“12月上旬”。若截止延至11/30，抽签顺延至12月上旬逻辑自洽。",
+      "起终点仅南方+一处明确写“起终点均设在河源市体育馆”，河源日报只写“在河源市体育馆鸣枪”，严格说没有第二家独立来源确认终点，但 zuicool/chinamarathon 赛事地均标“河源市体育馆”，可作弱佐证。"
+    ]
+  },
+  {
+    "lead": "梅州",
+    "verdict": "publishable",
+    "reason": "当届组委会《报名须知》全文（署名“梅州马拉松赛组委会”）2026-10-01 经梅州日报官方客户端掌上梅州刊发，含全马/半马分设起终点、12000人规模、180元/人；11-25 稿再确认报名 11/26 18:00 截止。官网确实仍是往届，不能作为当届依据。",
+    "name": "2026梅州马拉松",
+    "year": 2026,
+    "city": "梅州",
+    "start_date": "2026-12-27",
+    "event_status": "upcoming",
+    "categories": [
+      {"name": "马拉松", "distance_km": 42.195, "registration_fee": 180, "participant_limit": 3000},
+      {"name": "半程马拉松", "distance_km": 21.0975, "registration_fee": 180, "participant_limit": 9000}
+    ],
+    "start_point": "梅县人民广场（梅县区）",
+    "end_point": "全马：院士广场；半马：梅县区人民广场",
+    "registration_start": "2026-10-01",
+    "registration_end": "2026-11-26 18:00",
+    "official_url": "http://hakka.sport-china.cn/",
+    "sources": [
+      {"url": "https://y.meizhou.cn/meizhou/p/243451.html", "type": "media", "published": "2026-10-01", "claim": "当届组委会《报名须知》全文（署名“梅州马拉松赛组委会”，掌上梅州/梅州日报刊发）：start_date 12月27日07:30、categories 规模与费用、registration_start/end、全马与半马完整路线与分设起终点、退改规则、报名资格（需24个月内成绩证书）"},
+      {"url": "https://mzrb.meizhou.cn/html/2026-10/02/content_414084.htm", "type": "media", "published": "2026-10-02", "claim": "梅州日报数字报：10月1日报名启动、截止11月26日18:00、中签12月初公布、12月27日比赛、总规模12000人、报名费均180元/人（含计时芯片、服装、补给、保险）、主办/承办/运营单位名单"},
+      {"url": "https://y.meizhou.cn/meizhou/p/247401.html", "type": "media", "published": "2026-11-25", "claim": "最新进展（报名最后一天）：11月26日18:00截止、12月27日07:30、田协A类认证赛事、12000人、全马3000/半马9000、180元/人、先缴费后抽签、12月初公布中签、增设常青赛（50–79岁）"},
+      {"url": "https://reg.zuicool.com/12088", "type": "media", "published": "2026-10", "claim": "报名平台页（组委会授权渠道）：赛事日期12月27日、地点梅县人民广场、报名截止11月26日18:00、两项目各180元、即日起–11/26开放预报名及缴费、12月初抽签、官方公众号“第一赛道”“梅州马拉松赛”、官方邮箱 mz@sport-china.cn"},
+      {"url": "http://hakka.sport-china.cn/", "type": "official_site", "published": null, "claim": "official_url 存在性确认（新中体育承办的赛事官网入口），但页面内容读取被截断，无法验证是否为当届；据反馈仍显示2024届，故不作为当届依据"},
+      {"url": "https://static.nfnews.com/content/202601/05/c12052847.html", "type": "media", "published": "2026-01-05", "claim": "2026年马拉松赛事目录（中国田协发布）中广东29场、17场A类含“梅州马拉松”，属年度计划层面的A类与办赛城市佐证"}
+    ],
+    "gaps": [
+      "组委会自有公众号（“梅州马拉松赛”“第一赛道”）文章正文被微信 CAPTCHA 拦截（mp.weixin.qq.com/mp/wappoc_appmsgcaptcha，“当前环境异常”），无法给出公众号原文链接。",
+      "官网 hakka.sport-china.cn 未能验证内容（读取被截断），据反馈仍挂2024届——这是本条最大的坑：不能用官网当届届证据。",
+      "中国田协官网 athletics.org.cn 的《2026年马拉松赛事目录》原文未直接打开（发布在微信，被拦），A类只用南方+ 的转载与百科引述佐证。",
+      "梅州市体育局/梅州市政府官网未见当届赛事公告页（站内只有规划类文件提到“打造梅州马拉松品牌”）。",
+      "关门时间、各公里点关门时刻、参赛包领取安排未取到。"
+    ],
+    "conflicts": [
+      "认证等级口径：zuicool 报名页赛事简介写“田协A类申报中”，竞赛规程页写“技术认证：中国田径协会（拟）”；而2026年赛事目录（转载）把梅州马拉松列入A类。→ 目录为计划口径，实际以赛前田协公告为准，JSON 中未单列认证字段，此处记录以备审核。",
+      "赛事名称冠名变化：官方渠道仍用“2026梅州马拉松”，11月下旬报道出现“2026广汽埃安梅州马拉松”，属新增冠名，非赛事变更。",
+      "全马与半马终点不同（院士广场 vs 梅县区人民广场），起点同为梅县人民广场——若沿用往年“同起终点”模板会出错。"
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+# 依赖
+node_modules/
+
+# HBuilderX 编译产物与打包目录
+unpackage/
+dist/
+
+# 测试临时目录与本地数据库文件
+tests/.tmp/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+# pytest 临时目录
+server/pytest-of-*/
+pytest-of-*/
+# 安装包（构建产物，单独分发，不入库）
+*.apk
+*.aab
+# 数据库备份文件（运行期生成在应用私有目录，仓库内不保留）
+_doc/backup/
+
+# 日志
+*.log
+.logs/
+
+# 数据库备份与权限诊断报告（本机运行产物，不入库）
+backups/
+_acl-reports/
+
+# 数据快照导出目录（发布产物，按需上传，不入库）
+server/exports/
+
+# Python 服务端
+server/.env
+server/.venv/
+server/.runtime/
+__pycache__/
+*.pyc
+.pytest_cache/
+server/.coverage
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.hbuilderx/
+.DS_Store
+Thumbs.db
+
+# Android 签名证书（只在本地保留，丢失无法覆盖升级）
+*.keystore
+*.jks
+*.p12
+
+# 本地配置、密钥及临时调试输出（示例配置可以提交）
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+.emu*.out
+.emu*.err
+work/

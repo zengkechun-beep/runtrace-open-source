@@ -1,0 +1,183 @@
+{
+  "fetched_at": "2026-11-26",
+  "events": [
+    {
+      "event_id": "436f3c3b-bb7e-4754-926b-2a4eb804d818",
+      "event_name": "2026虎门半程马拉松",
+      "places": [
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "东莞虎门豪门大饭店",
+          "address": "东莞市虎门镇虎门大道122号",
+          "distance_m": null,
+          "source_url": "https://www.grandnobledongguan.com/Contact.html",
+          "note": "地址取自酒店官网联系页（官网写122号；部分地图标121号，以官网为准）。官网未给出到虎门公园（东门）的距离，distance_m 留空。本场起终点同址，该点同时服务起点与终点。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "新鑫酒店（虎门公园天虹购物中心店）",
+          "address": "东莞市虎门镇连升中路17号1楼（鸿迅大厦）",
+          "distance_m": null,
+          "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/8555782.html",
+          "note": "地址取自携程酒店详情页。与虎门公园同处连升中路，页面未标注到东门的距离，distance_m 留空。本场起终点同址。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "日本料理",
+          "name": "元通寿司(国际店)",
+          "address": "东莞市虎门镇连升中路11号虎门国际中心1层",
+          "distance_m": null,
+          "source_url": "https://you.ctrip.com/food/ctripyouyoustar212/11808762.html",
+          "note": "地址取自携程美食页；页面点评称“位于虎门公园斜对面”，但未给出具体米数，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "粤菜",
+          "name": "海澄轩海鲜酒家(虎门店)",
+          "address": "东莞市虎门镇金龙南路162号明苑度假村（明苑酒店）",
+          "distance_m": null,
+          "source_url": "https://you.ctrip.com/food/dongguan212/5505123-dianping.html",
+          "note": "地址取自携程美食页（餐厅信息栏）。点评称离虎门公园不远，但未给具体距离，distance_m 留空。"
+        }
+      ]
+    },
+    {
+      "event_id": "7c65f66b-3907-4b00-bfb6-8055ffb200a0",
+      "event_name": "2026深圳南山半程马拉松",
+      "places": [
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "深圳湾万怡酒店",
+          "address": "深圳市南山区科技南路16号",
+          "distance_m": null,
+          "source_url": "https://www.marriott.com.cn/hotels/szxsb-courtyard-shenzhen-bay/overview/",
+          "note": "地址取自万豪官网酒店页。位于深圳湾超级总部基地，页面未标注到人才公园东门（后海二桥）的距离，distance_m 留空。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "深圳湾1号莱佛士酒店",
+          "address": "深圳市南山区中心路3008号深圳湾1号T7",
+          "distance_m": null,
+          "source_url": "https://www.raffles.com/shenzhen/",
+          "note": "地址取自莱佛士官网（英文页 T7, One Shenzhen Bay, 3008 Zhongxin Road）。官网未标注到起点的距离，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "爵士乐餐吧",
+          "name": "LAVO(深圳湾万象城店)",
+          "address": "深圳市南山区科苑南路2888号深圳湾万象城BAYPLAZA-B105",
+          "distance_m": null,
+          "source_url": "https://you.ctrip.com/food/shenzhen26/133838805.html",
+          "note": "地址取自携程美食页餐厅信息栏（原页显示为科苑南路2888号深圳湾万象城BAYPLAZA-B105）。页面未给出到人才公园东门（后海二桥）的距离，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "泰国菜",
+          "name": "泰珍荟Siam Memory·甄选泰餐(深圳湾万象城店)",
+          "address": "深圳市南山区科苑南路2888号深圳湾万象城三楼L301",
+          "distance_m": null,
+          "source_url": "https://you.ctrip.com/food/shenzhen26/78668061.html",
+          "note": "地址取自携程美食页餐厅信息栏。与起点同在后海片区，页面未给具体距离，distance_m 留空。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "深圳湾木棉花酒店",
+          "address": "深圳市南山区滨海大道3001号",
+          "distance_m": null,
+          "source_url": "https://mm.ctrip.com/html5/hotel/hoteldetail/419431.html",
+          "note": "地址取自携程酒店详情页；酒店位于深圳湾体育中心西门入口内，页面只写“距后海地铁站步行550米”，未给到终点的距离，distance_m 留空。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "深圳凯宾斯基酒店",
+          "address": "深圳市南山区后海滨路海德三道",
+          "distance_m": null,
+          "source_url": "https://www.kempinski.com/en/hotel-shenzhen/overview/hotel-information/location",
+          "note": "地址取自凯宾斯基官网（官方中文地址仅写到海德三道，无门牌号）。官网未给到深圳湾体育中心的距离，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": "东北菜",
+          "name": "深圳湾木棉花酒店·小南洋海景餐厅(深圳湾店)",
+          "address": "深圳市南山区滨海大道3001号深圳湾木棉花酒店21楼",
+          "distance_m": null,
+          "source_url": "https://you.ctrip.com/food/shenzhen26/5177552-food.html",
+          "note": "地址取自携程美食页（餐厅信息栏）。位于终点深圳湾体育中心内的木棉花酒店，页面未给具体距离，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": "潮汕牛肉火锅",
+          "name": "八合里牛肉火锅(海岸城店)",
+          "address": "深圳市南山区粤海街道海德三道19号海岸大厦西座301A-302A",
+          "distance_m": null,
+          "source_url": "https://you.ctrip.com/food/shenzhen26/15487719-dianping200375008.html",
+          "note": "地址取自携程美食页餐厅信息栏。与终点同在海德三道，页面未给具体距离，distance_m 留空。"
+        }
+      ]
+    },
+    {
+      "event_id": "f7822fc7-9687-48cf-8e80-23c52e53e724",
+      "event_name": "农行杯·2026丹霞山马拉松赛",
+      "places": [
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "韶关芙蓉新城希尔顿花园酒店",
+          "address": "韶关市武江区芙阳路8号芙蓉商业广场",
+          "distance_m": null,
+          "source_url": "https://www.hilton.com.cn/zh-cn/hotels/cansggi-hilton-garden-inn-shaoguan-furong-new-town",
+          "note": "地址取自希尔顿官网酒店页。位于芙蓉新城，官网未给到韶州体育中心的距离，distance_m 留空。本场起终点同址。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "维也纳国际酒店·韶关佰旺广场近水楼台店",
+          "address": "韶关市武江区百旺大桥南侧佰旺美食城1号B塔B栋",
+          "distance_m": null,
+          "source_url": "https://mm.ctrip.com/html5/hotel/hoteldetail/25485112.html",
+          "note": "地址取自携程酒店详情页。店名含“韶州体育中心”，但页面未给出到体育中心的具体距离（网络另有约3.6公里的说法，来源为http文章，未采信），distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "烧腊快餐",
+          "name": "清记烧腊快餐(韶关市佰旺广场店)",
+          "address": "韶关市武江区佰旺美食城D栋D105号",
+          "distance_m": null,
+          "source_url": "https://shaoguan.city8.com/cater/85ccre72g14vbd5230_address",
+          "note": "地址取自城市吧门址页。位于佰旺美食城，页面未给到韶州体育中心的距离，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "云吞面",
+          "name": "正果云吞(佰旺广场店)",
+          "address": "韶关市武江区百旺东路南侧佰旺美食城C栋临街C23号",
+          "distance_m": null,
+          "source_url": "https://shaoguan.city8.com/cater/85cd9872g123b5f297",
+          "note": "地址取自城市吧商户页（详细地址栏）。与韶州体育中心同在武江区百旺片区，页面未给具体距离，distance_m 留空。"
+        }
+      ]
+    }
+  ]
+}

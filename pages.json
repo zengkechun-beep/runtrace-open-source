@@ -1,0 +1,181 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "跑迹 RunTrace",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/events/index",
+      "style": {
+        "navigationBarTitleText": "赛事中心",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/events/detail",
+      "style": {
+        "navigationBarTitleText": "赛事详情"
+      }
+    },
+    {
+      "path": "pages/events/travel",
+      "style": {
+        "navigationBarTitleText": "公共交通攻略"
+      }
+    },
+    {
+      "path": "pages/events/favorites",
+      "style": {
+        "navigationBarTitleText": "我的收藏"
+      }
+    },
+    {
+      "path": "pages/events/plans",
+      "style": {
+        "navigationBarTitleText": "我的报名"
+      }
+    },
+    {
+      "path": "pages/running/index",
+      "style": {
+        "navigationBarTitleText": "我的跑马档案",
+      "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/running/record-list",
+      "style": {
+        "navigationBarTitleText": "完赛成绩",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/running/record-form",
+      "style": {
+        "navigationBarTitleText": "录入完赛成绩"
+      }
+    },
+    {
+      "path": "pages/running/record-detail",
+      "style": {
+        "navigationBarTitleText": "成绩详情"
+      }
+    },
+    {
+      "path": "pages/running/record-trash",
+      "style": {
+        "navigationBarTitleText": "已删除成绩"
+      }
+    },
+    {
+      "path": "pages/running/share-card",
+      "style": {
+        "navigationBarTitleText": "成绩分享卡"
+      }
+    },
+    {
+      "path": "pages/running/map",
+      "style": {
+        "navigationBarTitleText": "跑马足迹"
+      }
+    },
+    {
+      "path": "pages/running/medals",
+      "style": {
+        "navigationBarTitleText": "我的奖牌墙"
+      }
+    },
+    {
+      "path": "pages/running/albums",
+      "style": {
+        "navigationBarTitleText": "我的赛事相册"
+      }
+    },
+    {
+      "path": "pages/running/album-detail",
+      "style": {
+        "navigationBarTitleText": "赛事相册"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+      "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/profile/edit",
+      "style": {
+        "navigationBarTitleText": "个人资料"
+      }
+    },
+    {
+      "path": "pages/profile/backup",
+      "style": {
+        "navigationBarTitleText": "完整备份与恢复"
+      }
+    },
+    {
+      "path": "pages/profile/about",
+      "style": {
+        "navigationBarTitleText": "关于与设置"
+      }
+    },
+    {
+      "path": "pages/profile/support",
+      "style": {
+        "navigationBarTitleText": "支持开发者"
+      }
+    },
+    {
+      "path": "pages/privacy/privacy",
+      "style": {
+        "navigationBarTitleText": "隐私政策"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#61736C",
+    "selectedColor": "#237B65",
+    "backgroundColor": "#FFFEF9",
+    "borderStyle": "white",
+    "fontSize": "11px",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/events/index",
+        "text": "赛事",
+        "iconPath": "static/tabbar/events.png",
+        "selectedIconPath": "static/tabbar/events-active.png"
+      },
+      {
+        "pagePath": "pages/running/index",
+        "text": "足迹",
+        "iconPath": "static/tabbar/footprints.png",
+        "selectedIconPath": "static/tabbar/footprints-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/profile.png",
+        "selectedIconPath": "static/tabbar/profile-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "跑迹 RunTrace",
+    "navigationBarBackgroundColor": "#F6F4ED",
+    "backgroundColor": "#F6F4ED"
+  }
+}

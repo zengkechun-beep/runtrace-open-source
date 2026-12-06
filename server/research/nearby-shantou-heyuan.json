@@ -1,0 +1,137 @@
+{
+  "fetched_at": "2026-11-26",
+  "events": [
+    {
+      "event_id": "e7d136c4-c902-4de0-a080-ddd8b822a073",
+      "event_name": "2026汕头马拉松",
+      "places": [
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "汕头海逸汇景酒店(万象城海滨路店)",
+          "address": "广东省汕头市金平区海滨路53号",
+          "distance_m": null,
+          "source_url": "https://hotels.ctrip.com/hotels/2311269.html",
+          "note": "地址取自携程酒店详情页（页内地址字段为“海滨路53号”）。与起点海滨路粤东信息大厦路段（粤东信息大厦，海滨路49号）同处海滨路、门牌相邻；页面未给出到起点的距离，距离未核实，distance_m 留空。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "汕头迎宾馆",
+          "address": "广东省汕头市金平区海滨路10号",
+          "distance_m": null,
+          "source_url": "https://hotels.ctrip.com/hotels/1243444.html",
+          "note": "地址取自携程酒店详情页（页内地址字段为“海滨路10号”）。同在起点所在的海滨路，页面未标注到起点的距离，距离未核实，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "潮汕小吃",
+          "name": "三身人餐饮店",
+          "address": "广东省汕头市金平区海滨路29号嘉泰雅园1幢102、202",
+          "distance_m": null,
+          "source_url": "https://st.bendibao.com/meishi/2020113/3799.shtm",
+          "note": "地址取自汕头本地宝美食文章（正文含“海滨路29号嘉泰雅园1幢102、202”）。位于起点同一路段海滨路，文章未给出到起点的距离，距离未核实，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "素食",
+          "name": "开元莲华素食府",
+          "address": "广东省汕头市金平区海滨路33号大洋集团西侧楼",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=bff5c7684a3e0293",
+          "note": "地址取自 360 地图商户详情页（页内地址“汕头市金平区海滨路33号大洋集团西侧楼”）。门牌33号紧邻起点粤东信息大厦（海滨路49号）所在路段，页面无距离数据，距离未核实，distance_m 留空。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "桔子酒店(汕头万象城店)",
+          "address": "广东省汕头市金平区中山中路148号",
+          "distance_m": null,
+          "source_url": "https://m.huazhu.com/Hotel/Detail/9009614",
+          "note": "地址取自华住会官方酒店页（正文含“中山中路148号”，电话 0754-81850888）。该店位于中山中路与金环南路交汇处附近，终点为金环南路；官方页面未给距离，距离未核实，distance_m 留空。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "finish",
+          "category_name": null,
+          "name": "锦江之星(汕头会展中心店)",
+          "address": "广东省汕头市金平区金环南路20号",
+          "distance_m": null,
+          "source_url": "https://hotel.cncn.com/hotel-123153-map.htm",
+          "note": "地址取自欣欣旅游酒店页（正文“地址：金环南路20号”），位于金环南路与长平路交汇处。终点即金环南路，门牌20号属终点路段，但页面未给具体距离，距离未核实，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": "潮汕菜",
+          "name": "潮府·潮汕菜·海鲜(万象城店)",
+          "address": "广东省汕头市龙湖区金环南路华润万象城6层613号商铺",
+          "distance_m": null,
+          "source_url": "https://you.ctrip.com/food/215/133495654.html",
+          "note": "地址取自携程美食页餐厅信息栏（正文“地 址：金环南路华润万象城6层613号商铺”，电话 +8613536886856）。万象城位于金环南路与长平路交汇处，即终点金环南路沿线；页面未给距离，距离未核实，distance_m 留空。"
+        },
+        {
+          "kind": "food",
+          "anchor": "finish",
+          "category_name": "海鲜大排档",
+          "name": "尚美味海鲜大排档(金环南路店)",
+          "address": "广东省汕头市金平区海棠园42栋42号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=2a26bbe1d5b88aa5",
+          "note": "地址取自 360 地图商户详情页（页内地址“汕头市金平区海棠园42栋42号”，店名含“金环南路店”）。该店标注在金环南路，属终点路段，页面无距离数据，距离未核实，distance_m 留空。"
+        }
+      ]
+    },
+    {
+      "event_id": "5e96be5f-0c94-49c4-9f87-24c00b5fcf98",
+      "event_name": "2026河源万绿湖马拉松",
+      "places": [
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "河源翔丰国际酒店",
+          "address": "广东省河源市源城区沿江东路1号",
+          "distance_m": null,
+          "source_url": "https://hotels.ctrip.com/hotels/535344.html",
+          "note": "地址取自携程酒店详情页（页面写作“广东河源源城区沿江东路一号”，即沿江东路1号）。起终点河源市体育馆亦在源城区沿江东路，页面未给到体育馆的距离，距离未核实，distance_m 留空。本场起终点同址，该点同时服务起点与终点。"
+        },
+        {
+          "kind": "hotel",
+          "anchor": "start",
+          "category_name": null,
+          "name": "河源迈豪国际酒店",
+          "address": "广东省河源市源城区沿江东路8号",
+          "distance_m": null,
+          "source_url": "https://hotels.ctrip.com/hotels/535342.html",
+          "note": "携程酒店详情页地址字段为“广东河源源城区沿江东路 (体育馆对面)”，门牌号 8 号见 360 地图同名酒店商户页（m.map.360.cn pid=4d8c1c916abd7673，标注“沿江东路8号”）。页面说明在体育馆对面但未给米数，距离未核实，distance_m 留空。本场起终点同址。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "粤菜海鲜",
+          "name": "粤香园海鲜酒家",
+          "address": "广东省河源市源城区沿江东路1号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=9c34caae5eee68a0",
+          "note": "地址取自 360 地图商户详情页（页内地址“河源市源城区沿江东路1号”）。与起终点河源市体育馆同处沿江东路，页面无距离数据，距离未核实，distance_m 留空。本场起终点同址。"
+        },
+        {
+          "kind": "food",
+          "anchor": "start",
+          "category_name": "客家菜",
+          "name": "淼鑫猪肚鸡(益和店)",
+          "address": "广东省河源市源城区沿江东路36号",
+          "distance_m": null,
+          "source_url": "https://m.map.360.cn/m/search/detail/pid=719821a397e7408b",
+          "note": "地址取自 360 地图商户详情页（页内地址“河源市源城区沿江东路36号”）。同在起终点河源市体育馆所在的沿江东路，页面无距离数据，距离未核实，distance_m 留空。本场起终点同址。"
+        }
+      ]
+    }
+  ]
+}

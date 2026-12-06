@@ -1,0 +1,269 @@
+[
+  {
+    "event_id": "f7822fc7-9687-48cf-8e80-23c52e53e724",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "张屋岭公交站",
+        "category_name": "公交站",
+        "address": "韶关市武江区韶州大道",
+        "source_url": "https://www.sohu.com/a/982143249_692809",
+        "note": "赛事公交指引中的下车站点，需乘韶州大道专线至张屋岭公交站，再步行/接驳至韶州体育中心。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "韶关站（高铁）至韶州体育中心",
+        "category_name": "高铁站接驳",
+        "address": "韶关市武江区韶关站",
+        "distance_m": 7200,
+        "source_url": "https://www.sohu.com/a/982143249_692809",
+        "note": "赛事指南写明韶关站至韶州体育中心—体育馆东区约7.2公里，车程约10-15分钟，打车最稳。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "维也纳国际酒店（韶关韶州体育中心佰旺广场店）",
+        "category_name": "连锁酒店",
+        "address": "韶关市武江区百旺大桥南侧佰旺美食城1#B塔B栋",
+        "source_url": "https://hotel.bestwehotel.com/HotelDetail/?hotelId=WYN1481289",
+        "note": "名字直接挂“韶州体育中心”，楼下即佰旺美食城，吃饭方便；到场馆仍需打车。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "韶关芙蓉新城希尔顿花园酒店",
+        "category_name": "国际连锁酒店",
+        "address": "广东省韶关市武江区芙阳路8号芙蓉商业广场",
+        "source_url": "https://www.hilton.com.cn/zh-cn/hotels/cansggi-hilton-garden-inn-shaoguan-furong-new-town",
+        "note": "位于芙蓉新城商业广场内，餐饮配套集中；官网列芙蓉山公园3.8公里。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "孟洲坝夜市",
+        "category_name": "夜市/美食街",
+        "address": "韶关市武江区韶州大道南侧沿河路段（韶关城投对面）",
+        "source_url": "https://www.sgwjq.gov.cn/zfxxgkml/content/mpost_2492873.html",
+        "note": "武江区政府划定的夜市路段，就在韶州大道靠河一侧、孟洲坝至韶州体育公园之间，赛前补给或赛后宵夜都顺路。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "领鲜农庄",
+        "category_name": "本地农庄菜",
+        "address": "韶关市武江区芙阳路芙蓉商业广场2号楼首层",
+        "source_url": "https://www.sohu.com/a/982143249_692809",
+        "note": "赛事餐饮推荐名录中的本地菜馆，与希尔顿花园酒店同在芙蓉商业广场，适合住芙蓉新城时解决正餐。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "韶关市芙蓉山国家矿山公园",
+        "category_name": "城市公园/矿山遗址",
+        "address": "韶关市武江区红玫路18号",
+        "source_url": "https://www.sg.gov.cn/ms/ggsscx/gycs/content/post_2854373.html",
+        "note": "市政府公布的公园场所，赛前领物后可顺路走走；园区较大，注意预留时间。"
+      }
+    ]
+  },
+  {
+    "event_id": "85349119-f26b-493f-9028-5dbe2cb279f5",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "体育西路站（地铁1号线/3号线）",
+        "category_name": "地铁 1/3 号线",
+        "address": "广州市天河区体育西路",
+        "distance_m": 290,
+        "source_url": "https://news.sohu.com/a/1045787295_161795",
+        "note": "C口出站步行约290米可达天河体育中心，是官方交通指引推荐的地铁站，赛日人流大建议早到。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "体育中心站（地铁1号线）",
+        "category_name": "地铁 1 号线",
+        "address": "广州市天河区天河路",
+        "distance_m": 580,
+        "source_url": "https://news.sohu.com/a/1045787295_161795",
+        "note": "D2口出站步行约580米可达；与体育西路站互为备选，可按安检排队情况择一。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "广州正佳广场万豪酒店",
+        "category_name": "五星级酒店",
+        "address": "广州市天河区天河路228号",
+        "source_url": "https://www.marriott.com.cn/hotels/canti-guangzhou-marriott-hotel-tianhe/overview/",
+        "note": "就在正佳广场上盖，步行可到天河体育中心起点，赛前领物和起跑日最省交通时间。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "广州酒家（体育东店）",
+        "category_name": "粤菜/早茶",
+        "address": "广州市天河区体育东路112号百福广场一、三、四楼",
+        "source_url": "https://www.gzr.com.cn/pinpaijiazu/guangzhoujiujia/10.html",
+        "note": "官网称位于天河体育中心商圈、地铁体育中心站对面，赛前补碳水或赛后聚餐都合适。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "陶陶居（正佳广场店）",
+        "category_name": "粤菜/茶点",
+        "address": "广州市天河区天河路228号正佳广场六楼C059商铺",
+        "source_url": "https://baike.baidu.com/item/%E9%99%B6%E9%99%B6%E5%B1%85%EF%BC%88%E6%AD%A3%E4%BD%B3%E5%B9%BF%E5%9C%BA%E5%BA%97%EF%BC%89/58335124",
+        "note": "营业时间约10:00-21:00，赛前一晚想吃早茶点心可来，离起点步行范围内。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "花城广场",
+        "category_name": "城市中轴景观广场",
+        "address": "广州市天河区花城大道89号",
+        "source_url": "https://goguangdong.southcn.com/node_1ae6d13690/497eee6c40.shtml",
+        "note": "珠江新城中轴广场，赛后可沿赛道方向散步看广州塔夜景，距天河体育中心约3公里。"
+      }
+    ]
+  },
+  {
+    "event_id": "7c65f66b-3907-4b00-bfb6-8055ffb200a0",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "后海站G口（地铁2号线/11号线）",
+        "category_name": "地铁 2/11 号线",
+        "address": "深圳市南山区后海地铁站",
+        "distance_m": 1000,
+        "source_url": "https://m.wenda.bendibao.com/mip/101755.shtm",
+        "note": "官方指引写后海站G口或登良站C口出站，步行1000米左右到起点（人才公园东门）。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "finish",
+        "name": "后海站H口（地铁2号线/11号线）",
+        "category_name": "地铁 2/11 号线",
+        "address": "深圳市南山区滨海大道3001号深圳湾体育中心",
+        "source_url": "https://www.sohu.com/a/689178892_161795",
+        "note": "深圳湾体育中心临近后海站H口，终点完赛后步行即可进站，避开打车高峰。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "深圳湾木棉花酒店",
+        "category_name": "精品酒店",
+        "address": "深圳市南山区滨海大道3001号（深圳湾体育中心西门入口内）",
+        "source_url": "https://mm.ctrip.com/html5/hotel/hoteldetail/419431.html",
+        "note": "酒店就在深圳湾体育中心西门入口内，终点即酒店，赛后回房最快。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "深圳凯宾斯基酒店",
+        "category_name": "五星级酒店",
+        "address": "深圳市南山区后海滨路海德三道",
+        "source_url": "https://www.kempinski.com/en/hotel-shenzhen/overview/hotel-information/location",
+        "note": "官网写后海站D2口紧邻酒店，沿后海滨路/海德三道可步行到终点深圳湾体育中心。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "味千拉面（深圳海岸城店）",
+        "category_name": "日式拉面",
+        "address": "深圳市南山区文心五路33号海岸城1楼160-161铺",
+        "source_url": "https://baike.baidu.com/item/%E5%91%B3%E5%8D%83%E6%8B%89%E9%9D%A2%EF%BC%88%E6%B7%B1%E5%9C%B3%E6%B5%B7%E5%B2%B8%E5%9F%8E%E5%BA%97%EF%BC%89/14274433",
+        "note": "海岸城内、邻近海德三道，营业至22:00，完赛后吃碗热汤面很合适。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "八合里牛肉火锅（海岸城店）",
+        "category_name": "潮汕牛肉火锅",
+        "address": "深圳市南山区海德三道19号海岸大厦西座301A-302A",
+        "source_url": "https://you.ctrip.com/food/shenzhen26/15487719-dianping200375008.html",
+        "note": "就在海德三道海岸大厦，离终点不远，适合跑完补蛋白，饭点需排队。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "深圳人才公园",
+        "category_name": "城市公园/海滨",
+        "address": "深圳市南山区深圳人才公园东门",
+        "source_url": "https://m.wenda.bendibao.com/mip/101755.shtm",
+        "note": "起点就在人才公园东门，公园6:00-23:00开放，赛前可在园内热身看深圳湾日出。"
+      }
+    ]
+  },
+  {
+    "event_id": "7c080e72-6ff7-4229-bd87-422c267b6bd9",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "阳江北站至闸坡汽车客运站公交（24路）",
+        "category_name": "公交 24 路",
+        "address": "阳江北站—闸坡汽车客运站（经海陵大堤、旅游大道，全程48公里）",
+        "source_url": "https://www.yangjiang.gov.cn/zfxxgkml/yjsjtysj/bmwj/qtwj/content/post_932925.html",
+        "note": "市交通运输局批复的线路，投入8辆车、约30分钟一班，从广湛高铁阳江北站直达闸坡。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "闸坡汽车客运站",
+        "category_name": "汽车客运站",
+        "address": "阳江市江城区闸坡镇",
+        "source_url": "https://www.yangjiang.gov.cn/zfxxgkml/yjsjtysj/bmwj/qtwj/content/post_932925.html",
+        "note": "岛内公交与长途班车枢纽，24路、阳江市区及广州方向班车都在此终到，距起终点闸坡镇区不远。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "吉祥园主题酒店（阳江海陵岛大角湾螺洲海滨公园店）",
+        "category_name": "主题酒店",
+        "address": "阳江市江城区闸坡镇海滨大道中螺洲沙滩公园旁",
+        "source_url": "https://www.wingontravel.com/hotel/detail-yangjiang-438720/zhapo-jixiangyuan-hotel/",
+        "note": "店名与地址都贴着螺洲海滨公园，起终点同址，赛前出门即到集结区。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "海陵岛保利皇冠假日酒店",
+        "category_name": "五星级度假酒店",
+        "address": "阳江市江城区保利大道海陵岛十里银滩N区内",
+        "source_url": "https://polyhotels.com/zh-CN/hotels/hldhgjr/meeting-rooms/zhoubian",
+        "note": "十里银滩度假区，官方页列南海一号博物馆、大角湾等周边；离闸坡镇区需打车，适合赛前静养。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "一夜埕步行街（闸坡海产品特色街）",
+        "category_name": "美食街/海味干货",
+        "address": "阳江市江城区闸坡镇东风路",
+        "source_url": "https://www.maigoo.com/citiao/1247911.html",
+        "note": "闸坡镇中心、紧邻大角湾景区的海味干货与小吃街，赛后买手信、吃海鲜都在这条街。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "海陵岛大角湾海上丝路旅游区",
+        "category_name": "5A 级滨海景区",
+        "address": "阳江市江城区闸坡镇海滨路38号",
+        "source_url": "https://you.ctrip.com/sight/yangjiang363/23017.html",
+        "note": "就在闸坡镇东南、螺洲公园旁，开放约09:30-17:30（16:45停止入园），赛后当天可顺路下海。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "广东海上丝绸之路博物馆（南海I号博物馆）",
+        "category_name": "博物馆/5A 景区",
+        "address": "广东省阳江市海陵岛试验区十里银滩",
+        "source_url": "https://www.msrmuseum.com/",
+        "note": "官方页写开馆9:00-17:30、全票70元；位于十里银滩，赛道途经南海I号一带，赛后顺路参观最省事。"
+      }
+    ]
+  }
+]

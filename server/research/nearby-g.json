@@ -1,0 +1,277 @@
+[
+  {
+    "event_id": "8d4bc57f-a508-4963-9958-d2b94596e756",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "地铁21号线增城广场站",
+        "category_name": "地铁站",
+        "address": "广州市增城区广汕公路与荔新公路交叉路口",
+        "source_url": "https://news.ycwb.com/2018-08/29/content_30077013.htm",
+        "note": "21号线快线站，片区是增城行政中心，其中一个出入口就在增城万达广场门口，出站步行即到增城广场；官方赛后稿确认2026年赛事起终点均设在增城广场，赛前领物和比赛日到场都不用再换公交。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "广汕高铁增城站",
+        "category_name": "高铁站",
+        "address": "广州市增城区（广汕铁路增城站）",
+        "source_url": "https://www.gz.gov.cn/zt/zzyyzq/gqdt/content/post_9949876.html",
+        "note": "广州市政府网：广汕高铁2023年9月26日开通，增城站是广汕铁路进入广州境内的第一站，站房1万平方米、2台6线（新塘站7台17线）。粤东方向选手可高铁直达，再换地铁21号线或打车到增城广场起终点。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "广州增城富力万达嘉华酒店",
+        "category_name": "五星级酒店",
+        "address": "广州市增城区荔城增城大道69号10幢",
+        "distance_m": 700,
+        "source_url": "https://www.guangzhouhotelschina.com/zh/near-zengcheng-square-1662038/",
+        "note": "OTA 聚合页标注「离增城广场0.7公里」（页面口径，未实地核），即距离字段来源；步行即可到起终点，是起点周边最省通勤的住宿，元旦赛事房量紧张建议早订。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "华记餐厅",
+        "category_name": "本地大排档",
+        "address": "广州市增城区荔城街洋角街24号",
+        "source_url": "https://api.nzpm.cn/nongjiale/13539.html",
+        "note": "南方农村报「真乡」页面：开了20多年的荔城本地大排档，招牌手撕鸡、炸云吞、网油猪肉丸，营业8:00-20:00；在荔城老城区，从增城广场打车前往，适合赛前碳水或赛后补一顿，附近几乎没有停车位。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "荔湖公园",
+        "category_name": "城市公园/湖景",
+        "address": "广州市增城区荔湖（赛事路线自增城广场向东西行经此处）",
+        "source_url": "https://www.gz.gov.cn/xw/zwlb/gqdt/zcq/content/post_10621471.html",
+        "note": "广州市政府网赛后稿写明路线「从增城广场出发，途经夏街大道、新城大道，沿增江画廊一路向东，在荔湖的湖光山色中跃步前行」；湖面开阔、绿道平缓，赛前可来试脚，感受赛道后半段氛围。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "增江画廊",
+        "category_name": "滨江景观带",
+        "address": "广州市增城区增江沿岸（路线出增城广场后沿江向东）",
+        "source_url": "https://www.gz.gov.cn/xw/zwlb/gqdt/zcq/content/post_10621471.html",
+        "note": "同上官方稿：赛道出增城广场后沿增江画廊一路向东，串联万寿禅寺、荔湖公园、荔堤栈道；江边绿道平缓，是赛前慢跑熟悉赛道与拍起跑点外景的首选。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "万寿禅寺",
+        "category_name": "寺院/人文景点",
+        "address": "广州市增城区荔城街道（增城广场以东，沿增江画廊至荔湖一带的赛道串联点）",
+        "source_url": "https://www.gz.gov.cn/xw/zwlb/gqdt/zcq/content/post_10621471.html",
+        "note": "广州市政府网赛后稿把万寿禅寺列为赛道串联点：出增城广场后经夏街大道、新城大道，沿增江画廊向东，同一段还串起荔湖公园、荔堤栈道。官方稿未给门牌号，地址按路线位置描述；赛后可从增城广场打车过去，顺路看江景与红墙寺院。"
+      }
+    ]
+  },
+  {
+    "event_id": "27c9210e-42c0-4404-9bcd-29bdef4a1d00",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "佛山顺德海骏达希尔顿酒店",
+        "category_name": "五星级酒店",
+        "address": "广东省佛山市顺德区容桂街道振华社区桂洲大道中67号",
+        "source_url": "https://www.hilton.com.cn/zh-CN/hotel/foshan/FUOHIHI/room7902.html",
+        "note": "希尔顿官网原文「酒店位于容桂中心区域，与海骏达城无缝连接」，而海骏达城广场就是2026容马起点，起跑日零通勤；页面未给到起点的具体距离，故不填距离字段。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "红星光发煲仔饭（大石街店）",
+        "category_name": "顺德菜/煲仔饭",
+        "address": "佛山市顺德区容桂街道大石街40号",
+        "source_url": "https://tw.trip.com/restaurant/china/foshan/detail/hongxing-guangfa-clay-pot-rice-32761368/",
+        "note": "Trip.com 餐厅页：容桂老字号煲仔饭，招牌窝蛋牛肉、腊肠腊肉、黄鳝排骨，营业11:00-14:00、17:00-20:00；在容桂老城，赛前从海骏达城打车过去，饭点要排队，适合赛前一天的碳水晚餐。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "赏当年顺德菜·民国餐馆（容桂店）",
+        "category_name": "顺德菜",
+        "address": "佛山市顺德区容桂街道东堤路7号E栋首层（渔人码头食品厂园区E座内）",
+        "source_url": "https://you.ctrip.com/food/207/78848315.html",
+        "note": "携程餐厅页地址写明在「渔人码头食品厂E座内」，即全程终点园区里，冲线后步行即可吃饭；人均约60元，招牌薄荷叶大虾、果木烧鸡、簸箕蒸四宝，民国风装修适合赛后排照。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "finish",
+        "name": "广珠城轨容桂站",
+        "category_name": "城际铁路站",
+        "address": "广东省佛山市顺德区容桂街道碧桂南路",
+        "source_url": "https://wapbaike.baidu.com/item/%E5%AE%B9%E6%A1%82%E7%AB%99/23767802",
+        "note": "百科（引顺德区/铁路资料）：广珠城际中间站，D字头到广州南约20分钟，站外可乘320/321/323/324/326/327/328/392路；到终点渔人码头可乘323或324路在「信德上城（渔人码头南）站」下车，步行约3分钟（页面口径）。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "顺德渔人码头",
+        "category_name": "滨河文创地标",
+        "address": "佛山市顺德区容桂街道东堤路渔人码头（2026容马全程终点）",
+        "source_url": "https://www.foshanplus.cn/news/300356886.html",
+        "note": "佛山+报道：渔人码头可赏蓝白灯塔与创意涂鸦，是容桂滨河打卡点；2026容马全程终点就设在渔人码头，冲线后顺路逛灯塔与江岸，园区内还有食品厂改造的餐饮店铺。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "柴油机1959",
+        "category_name": "文创园区",
+        "address": "佛山市顺德区容桂街道（渔人码头一带）",
+        "source_url": "https://www.foshanplus.cn/news/300356886.html",
+        "note": "佛山+报道：园区有工业风艺术装置、非遗体验与书画创作沙龙，与终点渔人码头相邻，完赛后步行可达；适合赛后排酸散步、拍照，也是等接驳车时的遮阴去处。"
+      }
+    ]
+  },
+  {
+    "event_id": "20cb3ad5-f609-4dcb-8a02-56bfd9c1d762",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "茂名海云雁酒店（中国第一滩店）",
+        "category_name": "度假酒店",
+        "address": "广东省茂名市电白区海滨二路中国第一滩景区内",
+        "source_url": "https://www.wingontravel.com/hotel/detail-maoming-1118516/oceanside-hotel",
+        "note": "永安旅游页面地址为「海滨二路中国第一滩景区内」，与起终点中国第一滩广场同园区，起跑日步行到集结区；页面显示有大型免费停车场，住客点评称走到沙滩约3分钟（点评口径，未填距离字段）。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "福屿酒店（中国第一滩店）",
+        "category_name": "海滨酒店",
+        "address": "广东省茂名市电白区海滨二路中国第一滩内（海浴安全义务救生队往西约60米）",
+        "distance_m": 300,
+        "source_url": "https://www.wingontravel.com/hotel/detail?HotelID=128056458",
+        "note": "2025年开业，OTA 页面「住宿周边」标注距中国第一滩旅游度假区0.3公里，即距离字段来源；出门即沙滩，步行到起终点广场，景区停车紧张但酒店可扫码免停。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "嘉嘉乐海鲜餐厅（中国第一滩旅游度假区店）",
+        "category_name": "海鲜餐厅",
+        "address": "广东省茂名市电白区南海街道一滩景区东侧商铺1-3号",
+        "source_url": "https://you.ctrip.com/food/ctripyouyoustar615/16671175.html",
+        "note": "携程页地址为「一滩景区东侧商铺1-3号」，就在起终点广场旁的景区商铺带，步行可达；页面显示人均约62元，招牌海鲜大拼盘、蒜蓉龙虾；点评口碑两极（3.7分），介意可换景区内其他海鲜店。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "中国第一滩公交站",
+        "category_name": "公交站",
+        "address": "广东省茂名市电白区南海街道海滨二路（中国第一滩景区入口）",
+        "source_url": "https://place.fliggy.com/poi/195716",
+        "note": "飞猪目的地页：中国第一滩地址为电白区南海镇海滨二路，可乘201/201专线、303/303专线、309、电白15路到「中国第一滩站」下车，进景区即起终点广场；比赛日有交通管制，建议优先坐官方接驳。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "茂名站北广场公交站（官方接驳上车点）",
+        "category_name": "接驳车/公交站",
+        "address": "广东省茂名市茂南区站前路茂名站北广场",
+        "source_url": "https://www.sohu.com/a/974701909_121117456",
+        "note": "官方手册转载（龙眼直播）：1月17日博览会接驳 09:30-20:00 每20分钟一班，由此直达中国第一滩北门东停车场；1月18日比赛日 05:15-06:00 每5分钟一班；1/16-18 选手凭号码布可免费坐茂名市内公交。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "晏镜岭",
+        "category_name": "滨海山岭/观景",
+        "address": "广东省茂名市电白区南海街道（中国第一滩旅游度假区以西约4公里）",
+        "distance_m": 4000,
+        "source_url": "https://wapbaike.baidu.com/item/%E6%99%8F%E9%95%9C%E5%B2%AD/10426101",
+        "note": "百科：位于第一滩以西约4公里（即距离字段来源），海拔169米，全年全天免费开放，山顶白灯塔可俯瞰童子湾；有登山栈道与观景台，赛后不想下水玩沙就来这里看海。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "中国第一滩—晏镜岭观光小火车",
+        "category_name": "景区观光交通",
+        "address": "广东省茂名市电白区南海街道（第一滩、虎头山、塘霞俚街、晏镜岭四站）",
+        "source_url": "https://wapbaike.baidu.com/item/%E6%99%8F%E9%95%9C%E5%B2%AD/10426101",
+        "note": "百科：2025年12月23日投入运营，全程5.6公里，设第一滩、虎头山、塘霞俚街、晏镜岭四站；首站就在中国第一滩起终点旁，赛后可直接坐一段去晏镜岭或疍家墟，免去找车。"
+      }
+    ]
+  },
+  {
+    "event_id": "f0188325-f8a5-48c3-8011-4226db225f32",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "徐闻星海湾酒店",
+        "category_name": "商务度假酒店",
+        "address": "广东省湛江市徐闻县徐海路（207国道旁）",
+        "source_url": "https://static.nfnews.com/content/202312/10/c8387528.html",
+        "note": "组委会《交通住宿指南》（南方+刊载）推荐酒店：207国道旁，紧邻海安新港码头，距客运总站、火车站约5分钟车程，超大停车场；指南标价298元/晚（2024版口径）。住县城，比赛日坐官方接驳去曲界镇起点。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "徐闻菠萝酒店",
+        "category_name": "主题酒店",
+        "address": "广东省湛江市徐闻县徐海大道西侧（税务局旁）",
+        "source_url": "https://static.nfnews.com/content/202312/10/c8387528.html",
+        "note": "同上指南推荐：菠萝主题设计，有健身房、室内恒温泳池、本土菠萝菜餐厅，酒店配小客车接送旅客；指南标价468-1188元/晚（2024版口径）。离县城接驳点近，赛前存包出发方便。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "徐闻新柏莱酒店",
+        "category_name": "商务酒店",
+        "address": "广东省湛江市徐闻县城东大道中段东方二路交叉口南",
+        "source_url": "https://static.nfnews.com/content/202312/10/c8387528.html",
+        "note": "同上指南推荐的经济型选择，位处城东大道繁华段，周边购物餐饮齐全；指南标价149-289元/晚（2024版口径）。预算优先的选手可住这里，比赛日早起坐接驳去起点。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "传统腌粉",
+        "category_name": "本地小吃/腌粉",
+        "address": "广东省湛江市徐闻县民主路徐闻县徐城镇第一小学西侧约40米",
+        "source_url": "https://zhanjiang.city8.com/cater/823rcg6e744eba4d49",
+        "note": "城市吧地图 POI：徐闻腌粉是本地招牌早餐小吃，这家在徐城老城民主路，靠近登云塔、贵生公园，附近可换徐闻11/13/15路公交；住县城时早上来一碗，再回酒店坐接驳去曲界起点。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "徐闻站",
+        "category_name": "铁路车站",
+        "address": "广东省湛江市徐闻县进港大道北段",
+        "source_url": "https://wapbaike.baidu.com/item/%E5%BE%90%E9%97%BB%E7%AB%99/4065142",
+        "note": "百科：粤海铁路四等站，在县城西北侧进港大道西侧50米、距县城中心2.8公里；徐闻汽车中心客运站距站约200米，可转公交到各乡镇。组委会指南另写明赛前两天在湛江西站—徐闻县城开行接驳车（南方+同源稿）。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "菠萝的海",
+        "category_name": "国家3A级景区/田园景观",
+        "address": "广东省湛江市徐闻县曲界镇",
+        "source_url": "https://epaper.southcn.com/nfdaily/html/202601/21/content_10160951.html",
+        "note": "南方日报数字报：2002年厉以宁站在曲界镇辽阔的菠萝田前感慨，遂有「菠萝的海」之名，如今已是国家级3A景区；2026徐闻半马终点菠萝的海观景台就在这片景区内，赛前可来熟悉起伏田道与风车景观。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "菠萝的海文旅产业服务中心（游客服务中心）",
+        "category_name": "游客中心/观景平台",
+        "address": "广东省湛江市徐闻县曲界镇菠萝的海景区（板桥水库旁）",
+        "source_url": "https://www.sznews.com/news/content/2026-07/04/content_32111609.htm",
+        "note": "深圳新闻网转广东文旅稿：2026年1月启用的游客服务中心，设360度观景平台，串联板桥水库等景观；就在半马终点观景台一带，完赛后登顶俯瞰整片菠萝田，也是赛后集合、等接驳的好位置。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "贵生书院",
+        "category_name": "省级文保/书院",
+        "address": "广东省湛江市徐闻县徐城街道贵生路237号",
+        "source_url": "https://www.020kh.com/zhanjiang/travel/xuwenguishengshuyuan",
+        "note": "汤显祖1591年倡建的书院，省级文保单位，免费参观、逢周一闭馆；在徐城老城贵生路，与县博物馆、孔庙、登云塔步行几分钟可达；赛前住县城时顺路看，再坐接驳去曲界起点。"
+      }
+    ]
+  }
+]

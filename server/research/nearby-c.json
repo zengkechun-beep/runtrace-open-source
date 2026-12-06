@@ -1,0 +1,256 @@
+[
+  {
+    "event_id": "e7d136c4-c902-4de0-a080-ddd8b822a073",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "汕头站",
+        "category_name": "高铁站",
+        "address": "汕头市龙湖区珠池街道泰山南路",
+        "source_url": "https://www.crecc.com/guangdong/shantou/",
+        "note": "粤东主要高铁枢纽，出站打车经海滨路可直达起点；另有汕头南站位于濠江区。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "汕头海逸汇景酒店(万象城海滨路店)",
+        "category_name": "酒店",
+        "address": "汕头市金平区海滨路53号",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/2311269.html",
+        "note": "与起点同在滨海长廊一线，出门即海滨路，赛前检录步行可达。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "汕头迎宾馆",
+        "category_name": "酒店",
+        "address": "汕头市金平区海滨路10号",
+        "source_url": "https://yingbin.hotelshantou.cn/index.html",
+        "note": "海滨路西段，靠近人民广场，适合赛前一日入住。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "开元莲华素食府",
+        "category_name": "素食餐厅",
+        "address": "汕头市金平区海滨路33号大洋集团西侧楼",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=bff5c7684a3e0293",
+        "note": "就在起点路段门牌 33 号，赛前清淡一餐方便。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "石炮台公园",
+        "category_name": "公园/古迹",
+        "address": "汕头市金平区海滨路20号",
+        "source_url": "https://you.ctrip.com/sight/shantou215/50169.html",
+        "note": "清代崎碌炮台所在地，沿海滨路步行即到，开放至夜间。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "桔子汕头万象城酒店",
+        "category_name": "酒店",
+        "address": "汕头市金平区中山中路148号（中山中路与金环南路交汇处）",
+        "source_url": "https://m.huazhu.com/Hotel/Detail/9009614",
+        "note": "位于终点金环南路路口，完赛后回房休息距离最短。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "潮府·潮汕菜·海鲜(万象城店)",
+        "category_name": "潮汕菜",
+        "address": "汕头市金环南路华润万象城6层613号商铺",
+        "source_url": "https://tw.trip.com/restaurant/china/shantou/detail/chao-food-chiu-chow-cuisine-133495654/",
+        "note": "终点金环南路万象城内，完赛补给可吃潮汕菜。"
+      }
+    ]
+  },
+  {
+    "event_id": "43f71b8c-c2ce-4e86-b7c2-6b7bf685144c",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "南朗站",
+        "category_name": "城际站",
+        "address": "广东省中山市南朗镇近崖口村",
+        "source_url": "https://www.crecc.com/guangdong/zhongshan/",
+        "note": "广珠城际车站，到马鞍岛尚有一段车程，建议提前约车或坐接驳。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "中山翠亨国际科创中心亚朵酒店",
+        "category_name": "酒店",
+        "address": "中山市南朗街道翠亨新区北辰路21号翠亨国际科创中心4栋20楼",
+        "source_url": "https://wap.ctrip.com/html5/hotel/hoteldetail/134233562.html",
+        "note": "位于马鞍岛上，靠近深中通道日出观赏点；起终点同址，此处即赛区。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "铂顿元世纪公寓",
+        "category_name": "酒店式公寓",
+        "address": "中山市翠亨新区马鞍岛（南中城际香山站附近）",
+        "source_url": "https://zsrbapp.zsnews.cn/home/content/newsContent/0/670889",
+        "note": "马鞍岛首家中高端酒店式公寓，273 间客房，适合团队包栋；起终点同址。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "听海一号",
+        "category_name": "海景餐厅",
+        "address": "中山市翠亨新区马鞍岛集盒·翠亨里园区内",
+        "source_url": "https://i.ifeng.com/c/8wwXSInU0jl",
+        "note": "就在起点园区内，巨轮造型海景位，主打中山本土风味与伶仃洋海产。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "广东中山翠亨国家湿地公园",
+        "category_name": "湿地公园",
+        "address": "中山市翠亨新区南朗街道横门西水道",
+        "source_url": "https://lyj.gd.gov.cn/zrjy/html/ztzs/content/post_4263482.html",
+        "note": "珠江口咸淡水交汇湿地，观鸟亲子去处，赛后可顺路一游。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "孙中山故里旅游区",
+        "category_name": "5A景区",
+        "address": "广东省中山市南朗街道翠亨大道45号",
+        "source_url": "https://www.sunzhongshanguli.com/h-msgBoard.html",
+        "note": "翠亨村 5A 景区，含孙中山故居，适合赛前一日安排半日游。"
+      }
+    ]
+  },
+  {
+    "event_id": "654d6dfe-7b3c-49df-8641-e92a15faa56c",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "江门站",
+        "category_name": "高铁站",
+        "address": "广东省江门市新会区江门大道",
+        "source_url": "https://www.crecc.com/guangdong/jiangmen/",
+        "note": "珠西综合交通枢纽，从新会区进城到五邑华侨广场需跨江，预留车程。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "江门富力万达嘉华酒店",
+        "category_name": "酒店",
+        "address": "江门市蓬江区发展大道万达广场3幢",
+        "source_url": "https://www.wandarealmjiangmen.cn/contact.html",
+        "note": "毗邻五邑华侨广场与万达广场，步行即可到集合地点。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "天堃国际酒店(江门汇悦大融城五邑华侨广场店)",
+        "category_name": "酒店",
+        "address": "江门市蓬江区白石大道166号2栋1楼（汇悦·大融城内）",
+        "source_url": "https://www.wingontravel.com/hotel/detail-jiangmen-11379874/top-creative-intl-hotel-jiangmen-joyful-imix-park-city",
+        "note": "店名即挂五邑华侨广场，位于汇悦·大融城商业体内，吃饭购物一并解决。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "海底捞火锅(汇悦城店)",
+        "category_name": "火锅",
+        "address": "广东省江门市蓬江区白石大道166号汇悦·大融城F2",
+        "source_url": "https://you.ctrip.com/food/Jiangmen362/15311648-dianping.html",
+        "note": "集合点旁商业体内，营业到深夜，适合赛前一晚聚餐。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "红高粱饭庄(白石总店)",
+        "category_name": "东北菜",
+        "address": "江门市蓬江区白石大道26号",
+        "source_url": "https://tw.trip.com/restaurant/china/jiangmen/detail/honggaoliang-30946068/",
+        "note": "白石大道同一条路上，营业 11:00-14:00、17:00-21:00，另做夜宵至次日 02:30。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "江门五邑华侨华人博物馆",
+        "category_name": "博物馆",
+        "address": "江门市蓬江区五邑华侨广场内",
+        "source_url": "https://www.jiangmenmuseum.com/WebSite/25/hqhrbwg/p_1.html",
+        "note": "就在集合广场内，领物后可直接进馆看五邑华侨史。"
+      }
+    ]
+  },
+  {
+    "event_id": "5e96be5f-0c94-49c4-9f87-24c00b5fcf98",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "河源东站",
+        "category_name": "高铁站",
+        "address": "广东省河源市江东新区临江镇年丰村迎客大道旁",
+        "source_url": "https://www.crecc.com/guangdong/heyuan/",
+        "note": "赣深高铁站，在江东新区，进源城区老城过江约需一段车程。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "河源站",
+        "category_name": "火车站",
+        "address": "广东省河源市源城区建设大道西1号",
+        "source_url": "https://www.crecc.com/guangdong/heyuan/",
+        "note": "普速车站在市区内，距沿江东路赛区更近，适合坐普速抵达。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "河源翔丰国际酒店",
+        "category_name": "酒店",
+        "address": "河源市源城区沿江东路一号",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/535344.html",
+        "note": "一线江景，与市体育馆同在沿江东路，起终点同址步行可达。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "河源迈豪国际酒店",
+        "category_name": "酒店",
+        "address": "河源市源城区沿江东路（体育馆对面）",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/535342.html",
+        "note": "就在体育馆对面，起终点同址，存包与休息最省事。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "粤香园海鲜酒家",
+        "category_name": "粤菜海鲜",
+        "address": "河源市源城区沿江东路1号",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=9c34caae5eee68a0",
+        "note": "沿江东路体育馆同路段，万绿湖鱼鲜是本地招牌。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "淼鑫猪肚鸡(益和店)",
+        "category_name": "客家菜/猪肚鸡",
+        "address": "河源市源城区沿江东路36号",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=719821a397e7408b",
+        "note": "沿江东路客家风味，赛前暖胃汤锅，离起点不远。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "河源恐龙文博园（河源恐龙博物馆）",
+        "category_name": "4A景区/博物馆",
+        "address": "河源市源城区滨江大道龟峰塔下",
+        "source_url": "https://www.hyklbwg.com/about/nameshow.php?pid=77",
+        "note": "藏恐龙蛋化石两万余枚，含龟峰塔，赛后可带孩子逛半天。"
+      }
+    ]
+  }
+]

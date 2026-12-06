@@ -1,0 +1,277 @@
+[
+  {
+    "event_id": "7c1ef489-4f2a-424d-a9eb-2569eb9d699f",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "清新花园酒店",
+        "category_name": "城市酒店",
+        "address": "清远市清新区环城中路8号",
+        "distance_m": 13600,
+        "source_url": "https://static.nfnews.com/content/202603/10/c12229628.html",
+        "note": "清远马拉松官方参赛指南把这里设为赛前接驳线1的始发站（酒店南门上车），直达起点清远市体育馆北门，官方公布线路里程13.6公里、约45分钟，赛前按班次滚动发车；住清新区的跑友不用自己找车。地址取自携程酒店页，里程为官方接驳线路口径。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "美林湖温泉大酒店",
+        "category_name": "温泉度假酒店",
+        "address": "清远市清城区山前旅游大道168号",
+        "distance_m": 29500,
+        "source_url": "https://static.nfnews.com/content/202603/10/c12229628.html",
+        "note": "官方参赛指南列为赛前接驳线4站点，线路29.5公里、约60分钟，途中经美林湖温泉大酒店、龙塘城际站；适合带家属泡温泉、自驾到酒店再坐官方车。离起点很远，务必按官方班次，别临时打车赶点。地址来自携程/艺龙同源酒店页（页面抓取被截断），建议复核门牌。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "顺盈时代广场",
+        "category_name": "商业综合体（餐饮聚集）",
+        "address": "清远市清城区人民一路与静福路交汇处",
+        "source_url": "https://qingyuan.leyoujia.com/xq/detail/53488.html",
+        "note": "22万平方米商业体，页面介绍内设大型特色美食中心（中式餐饮、特色小食、清远美食、无国界饮食）并有影院和海洋馆主题乐园，适合赛前领物后补给、赛后聚餐；位于清城区新城片区，从体育馆起点打车前往。来源为房产信息网站的商场介绍页，非官方，建议复核营业状态。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "江滨公园（北江边）",
+        "category_name": "滨江公园",
+        "address": "清远市清城区凤鸣路与北江二路交叉口东50米",
+        "source_url": "https://you.ctrip.com/sight/qingyuan517/49963.html",
+        "note": "沿北江约2400米的滨江带，被称“清远小外滩”，全年全天开放，有北江之母像；赛前晨跑热身、赛后沿江散步放松都合适。在清城区旧城江边，离体育馆起点需短途车程，可与顺盈时代广场分开安排。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "高铁清远站",
+        "category_name": "高铁站",
+        "address": "清远市清城区洲心镇五一村",
+        "source_url": "https://static.nfnews.com/content/202603/10/c12229628.html",
+        "note": "官方参赛指南指定高铁清远站为赛前主要到达站，赛时开免费接驳至凤翔小学（领物与集结区），线路11.2公里、约25分钟、52班次；出站跟赛事指引上车即可，不必自己打车。站址取自铁路信息站（清远站 QBQ：清城区洲心镇五一村）。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "广清城际清城站",
+        "category_name": "城际铁路站",
+        "address": "清远市清城区清远大道南侧",
+        "source_url": "https://static.nfnews.com/content/202603/10/c12229628.html",
+        "note": "离起点最近的轨道站，官方安排免费接驳至凤翔小学，线路2.3公里、约8分钟、60班次；从广州北、花都方向来可优先选城际而非高铁。站址各源表述不一（另有“湖城大道与凤翔南路交叉口西北角”一说），出行前建议再核对导航。"
+      }
+    ]
+  },
+  {
+    "event_id": "b40b7bcd-366c-4e86-ad6b-f320291c4673",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "清远连南华美达安可酒店",
+        "category_name": "品牌连锁酒店",
+        "address": "连南瑶族自治县三江镇府前路8号",
+        "source_url": "https://www.wingontravel.com/hotel/detail?HotelID=121181626",
+        "note": "2024年开业，就在起点连南县人民政府所在的府前路上，步行即可到集结区，是这场半马最省通勤的住宿；页面标注距连南青少年宫0.3公里、广东瑶族博物馆1.7公里、万山朝王5.6公里，赛前一日住这里最稳。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "君悦酒店（顺德广场店）",
+        "category_name": "商务酒店",
+        "address": "连南瑶族自治县三江镇民族一路38号",
+        "source_url": "https://www.wingontravel.com/hotel/detail?HotelID=997178",
+        "note": "2006年开业、2023年装修，页面标注距青少年宫0.6公里、瑶族博物馆0.9公里、万山朝王5公里；点评提到“楼下就有很多吃的”，赛后补给和吃晚饭都方便。在民族一路，步行可达府前路起点片区。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "连南中和国际大酒店",
+        "category_name": "综合型酒店（带大型停车场）",
+        "address": "连南瑶族自治县三江镇团结大道",
+        "source_url": "https://qingyuan.city8.com/media/846bmp72fnmrb81b8a_address",
+        "note": "页面介绍其位于团结大道、处县城核心地段，毗邻二广高速与清连高速，自带约60个车位的大型停车场，适合自驾带家人的跑友；停车后沿团结大道进城即到府前路起点。信息取自城市吧顺德广场周边酒店简介，暂无酒店自有页面，建议复核房态。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "顺德广场（县城餐饮集中区）",
+        "category_name": "商业广场/美食聚集",
+        "address": "连南瑶族自治县三江镇顺德广场（近团结大道、顺德大道与府前路）",
+        "source_url": "https://qingyuan.city8.com/media/846bmp72fnmrb81b8a_address",
+        "note": "县城主要商业广场，周边集中美景酒楼（顺德大道）、原味石磨肠粉·农家竹筒饭、金鸿利早餐宵夜、金记早餐店等；起点县政府就在府前路一侧，赛后步行过来吃饭最顺。附近公交有县政府站、体育馆站、连南汽车站（帝豪广场）站，可换连南1—4路。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "广东瑶族博物馆",
+        "category_name": "博物馆",
+        "address": "连南瑶族自治县三江镇博物馆路1号",
+        "source_url": "https://www.prdculture.org.cn/ygawlzxw/bwgk/202603/cc017c9eed11497aa8b19084bc2a30d1.shtml",
+        "note": "官方攻略把瑶族博物馆写进赛道沿线，且赛事期间免费开放；周二至周日9:00–17:00、周一闭馆，看展要留半天。在三江镇博物馆路，离府前路起点片区短途车程，可与顺德广场同日安排。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "万山朝王国家石漠公园",
+        "category_name": "国家石漠公园",
+        "address": "连南瑶族自治县三排镇对面石山群（县城南面）",
+        "distance_m": 8000,
+        "source_url": "https://www.liannan.gov.cn/tzln/tzzn/content/mpost_1869807.html",
+        "note": "县政府页介绍：位于县城南面、三排镇对面的石山群，公园距县城8公里，“点将台”可看千余座石山，是官方攻略推荐的赛道周边景点；建议自驾或包车，赛前一天去更从容，比赛日请勿安排。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "连南站（汽车客运站）",
+        "category_name": "长途客运站",
+        "address": "连南瑶族自治县三江镇顺德大道与府前路交汇处",
+        "source_url": "https://www.chuxing365.com/businfo/toBusInfoPage?busid=901120000000392&province=%E5%B9%BF%E4%B8%9C%E7%9C%81&findname=%E6%B8%85%E8%BF%9C%E5%B8%82&word=%E6%B8%85%E8%BF%9C%E8%BF%9E%E5%8D%97%E7%AB%99",
+        "note": "长途到连南的落地点，就在府前路与顺德大道交汇处，下车步行即到县政府起点片区；营业6:00–17:30，电话0763-8662346。官方攻略另开清远/广州/佛山/深圳方向直通车和连州往返连南接驳专线，班次以官方推文为准，不要按固定时刻规划。"
+      }
+    ]
+  },
+  {
+    "event_id": "35501b75-7320-4e9f-8ea5-6c4ec39430ee",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "顺德美的臻品之选酒店",
+        "category_name": "高端品牌酒店",
+        "address": "佛山市顺德区北滘镇君岭路6号B栋",
+        "source_url": "https://www.marriott.com.cn/hotels/szxtx-midea-shunde-a-tribute-portfolio-hotel/overview/",
+        "note": "万豪臻品之选，落在北滘新城、毗邻君兰高尔夫，共65间房，页面称距广州南站约30分钟车程，是外地跑友住起点附近的首选；到北滘门广场起点短途车程或骑行。房量少，赛期务必早订。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "北滘公园地铁站（B2口）",
+        "category_name": "地铁换乘站",
+        "address": "佛山市顺德区北滘镇北滘公园地铁站B2口（人昌路一带）",
+        "source_url": "https://jtys.foshan.gov.cn/jtdt/jtdt/content/post_5821349.html",
+        "note": "佛山地铁3号线与广州地铁7号线同站换乘；佛山市交通运输局出行指南指定 B2 口为到达口——广州南站乘7号线（美的大道方向）7站即到，白云机场方向则3号线→2号线→7号线。出站就是人昌路、北滘门广场一侧，步行进起点集结区。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "广珠城轨北滘站",
+        "category_name": "城际铁路站",
+        "address": "佛山市顺德区北滘镇（广珠城际北滘站）",
+        "source_url": "https://jtys.foshan.gov.cn/jtdt/jtdt/content/post_5821349.html",
+        "note": "官方出行指南给的路线：出站步行到广珠城轨北滘站公交站，乘333路（乐从医院方向）20站到北滘公园地铁站（林上路）站，再步行700米到北滘公园一带；适合中山、珠海方向来的跑友。也可打车直达北滘门广场。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "岭南和园",
+        "category_name": "岭南园林",
+        "address": "佛山市顺德区北滘镇人昌路12号",
+        "source_url": "https://you.ctrip.com/sight/foshan207/4672657.html",
+        "note": "就在北滘门广场旁的人昌路上，赛后顺路逛的岭南园林；周二至周日9:00–17:30（17:00停止入园，周一闭馆），门票30元、佛山户籍免费，电话0757-22666999。距起点步行可达，适合赛后半天。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "陈村花卉世界会展中心",
+        "category_name": "会展/花卉园区",
+        "address": "佛山市顺德区陈村镇牡丹路28号",
+        "source_url": "https://you.ctrip.com/sight/foshan207/149963283.html",
+        "note": "半马终点所在园区（开放9:00–17:30，0757-23832898）；官方赛后报道称终点在此设顺德美食街，跑完就地补给、逛花市。返程可打车到陈村或北滘的轨道站，散场高峰建议预留时间。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "顺德美食街（半马终点）",
+        "category_name": "赛事美食市集",
+        "address": "佛山市顺德区陈村镇花卉世界园区（半马终点）",
+        "source_url": "https://www.foshan.gov.cn/zwgk/zwdt/wqdt/sdq/content/post_7339855.html",
+        "note": "佛山市政府网赛后报道：终点设顺德美食街，集中陈村粉、双皮奶、均安蒸猪等顺德小吃；完赛后凭号码布就地补给最省事。属于赛事临时市集，仅比赛日前后开放，别当常态餐厅规划。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "黄但记（陈村粉老字号）",
+        "category_name": "老字号/非遗美食",
+        "address": "佛山市顺德区陈村镇景明路18号",
+        "source_url": "https://www.sdlib.com.cn/home/sdms/mscymdxqy/id/105813.html",
+        "note": "顺德图书馆美食数据库收录：1927年创号的中华餐饮名店，招牌咖喱蟹陈村粉、鸡油花雕蟹陈村粉、但记白切鹅，电话0757-23330288。在陈村镇景明路，离花卉世界终点短途车程，赛后正餐首选，饭点需排号。"
+      }
+    ]
+  },
+  {
+    "event_id": "8c84f0aa-5fd7-4e7a-b404-9fdd0d0c1b74",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "佛山高明碧桂园凤凰酒店",
+        "category_name": "度假型酒店",
+        "address": "佛山市高明区荷城街道三洲碧桂路188号",
+        "source_url": "https://gaomingcountrygardenphoenix.bgyhotels.com/contact.html",
+        "note": "官方赛前接驳线1的始发站，5:00–6:20 每15分钟一班直达起点高明体育中心北门；带家属、想住度假型酒店的跑友可优先。总机+86-757-88611111，赛期房量紧张。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "佛山高明联塑万怡酒店",
+        "category_name": "品牌连锁酒店",
+        "address": "佛山市高明区高明大道东492号",
+        "source_url": "https://www.marriott.com.cn/hotels/fuoga-courtyard-foshan-gaoming/overview/",
+        "note": "官方接驳线1经停站，紧邻高明大道主干道，去高明体育中心起点和回程都顺；万豪页面标注距高明客运站约4公里，长途大巴到达后打车很近。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "高明汽车客运站",
+        "category_name": "长途客运站",
+        "address": "佛山市高明区高明大道东123号",
+        "source_url": "https://www.chuxing365.com/businfo/toBusInfoPage?busid=901120000000129&province=%E5%B9%BF%E4%B8%9C%E7%9C%81&findname=%E4%BD%9B%E5%B1%B1%E5%B8%82&word=%E9%AB%98%E6%98%8E%E6%B1%BD%E8%BD%A6%E5%AE%A2%E8%BF%90%E7%AB%99",
+        "note": "官方赛前接驳线6的始发站（高明客运站—荷城市场—维也纳酒店新亨广场店—体育中心），长途到达后可直接换接驳车；营业6:00–20:30，电话0757-88219833。站前即高明大道，打车到起点也快。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "赛前免费接驳专线（高明区交通运输局开行）",
+        "category_name": "赛事接驳",
+        "address": "佛山市高明区荷城街道高明体育中心（各线路终点/起跑点）",
+        "source_url": "https://www.gaoming.gov.cn/fsgmjtj/gkmlpt/content/7/7351/post_7351531.html",
+        "note": "官方公告：赛前5:00–6:20 每15分钟一班，6条线覆盖碧桂园凤凰、万怡、丽枫(鹭湖店)、鹭湖岭南花园、明城镇政府、世纪广场、博艺酒店、铂顿国际公寓、恒威大酒店、客运站、荷城市场、维也纳(新亨广场)；半马赛后8:30–10:30送回各酒店，全马赛后10:00–13:30由明城广场疏散。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "万亩稻田（崇步、新岗片区）",
+        "category_name": "现代农业园区",
+        "address": "佛山市高明区明城镇崇步村委会及新岗村委会",
+        "source_url": "https://fxfs.wangxinfoshan.com/wenmingchuangjian/43249.html",
+        "note": "赛事主题“万亩稻田”的实际所在：省级现代农业产业园、大湾区现代都市农业综合示范区核心区，高明“三大万亩工程”之一，2026年丰收节市级会场。全马终点在明城镇明城广场，跑完可顺路看稻田，需短途车程。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "明城广场",
+        "category_name": "城镇广场（全马终点）",
+        "address": "佛山市高明区明城镇明城广场（近明六路、明七路、城六东路）",
+        "source_url": "https://fs.city8.com/transport/84fauo70ii12b0694f",
+        "note": "全马终点。广场公交站有561A、561B、562、563、564、564短线、565、566、568路，510路可回高明客运站；半马不经过这里，全马跑完按官方接驳（10:00–13:30）回酒店或体育中心。广场本身无官方介绍页，位置取自城市吧公交站页，建议复核。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "凤缘濑粉",
+        "category_name": "本地老字号（濑粉）",
+        "address": "佛山市高明区荷城街道竹园路27号",
+        "source_url": "https://static.nfnews.com/content/202608/03/c12687192.html",
+        "note": "高明发布「濑粉地图2.0」收录：做了24年、四代传承的濑粉非遗手艺，5:00–14:00营业、只做早午市，电话15625494181。在荷城街道，离体育中心起点短途车程，赛前早餐或赛后补碳水都合适。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "莲兴濑粉店",
+        "category_name": "本地濑粉店",
+        "address": "佛山市高明区荷城街道米兰路83号宏业C座4楼",
+        "source_url": "https://static.nfnews.com/content/202608/03/c12687192.html",
+        "note": "同属官方濑粉地图收录店，4:45–13:00营业、只做早市，电话13138222668；位置在米兰路商住楼4楼，需按门牌找上楼。在荷城街道，适合赛前一日踩点吃早餐，比赛日别指望它开门到下午。"
+      }
+    ]
+  }
+]

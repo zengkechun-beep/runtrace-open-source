@@ -1,0 +1,16 @@
+{
+  "name": "runtrace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "跑迹 RunTrace V1.0 本地 SQLite 数据库模块",
+  "scripts": {
+    "test": "node --test tests/",
+    "test:in-process": "node --test --test-isolation=none \"tests/db/**/*.test.js\" && node --test --test-isolation=none \"tests/app/*.test.js\"",
+    "test:db": "node --test --test-isolation=none \"tests/db/**/*.test.js\"",
+    "test:app": "node --test --test-isolation=none \"tests/app/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

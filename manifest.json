@@ -1,0 +1,91 @@
+{
+    "name" : "跑迹",
+    "appid" : "__UNI__1860E42",
+    "description" : "跑迹 RunTrace V1.0 单机版：马拉松赛事查询与个人跑马档案",
+    "versionName" : "1.0.2",
+    "versionCode" : "102",
+    "transformPx" : false,
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "modules" : {
+            "SQLite" : {},
+            "Geolocation" : {},
+            "Share" : {}
+        },
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        "distribute" : {
+            "icons" : {
+                "android" : {
+                    "hdpi" : "static/brand/icon/icon-72.png",
+                    "xhdpi" : "static/brand/icon/icon-96.png",
+                    "xxhdpi" : "static/brand/icon/icon-144.png",
+                    "xxxhdpi" : "static/brand/icon/icon-192.png"
+                }
+            },
+            "splashscreen" : {
+                "androidStyle" : "common",
+                "android" : {
+                    "hdpi" : "static/brand/splash/splash-480x762.png",
+                    "xhdpi" : "static/brand/splash/splash-720x1136.png",
+                    "xxhdpi" : "static/brand/splash/splash-1080x1704.png"
+                }
+            },
+            "android" : {
+                "packagename" : "com.runtrace.app",
+                "minSdkVersion" : 21,
+                "targetSdkVersion" : 35,
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_COARSE_LOCATION\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>"
+                ]
+            },
+            "ios" : {
+                "privacyDescription" : {
+                    "NSPhotoLibraryUsageDescription" : "选择赛事照片、完赛证书和真实奖牌照片，照片只保存在本机。",
+                    "NSPhotoLibraryAddUsageDescription" : "保存你选择的照片副本到本机应用目录，不会上传到服务器。",
+                    "NSCameraUsageDescription" : "拍摄或扫描完赛证书、奖牌照片，照片只保存在本机。",
+                    "NSLocationWhenInUseUsageDescription" : "在你主动点击「定位」时读取一次位置，用于把首页城市切换到最近的广东城市；位置不保存、不上传。"
+                },
+                "dSYMs" : false
+            },
+            "sdkConfigs" : {
+                "geolocation" : {
+                    "system" : {
+                        "__platform__" : [ "ios", "android" ]
+                    }
+                }
+            }
+        }
+    },
+    "quickapp" : {},
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "vueVersion" : "3"
+}

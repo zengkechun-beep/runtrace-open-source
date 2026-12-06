@@ -1,0 +1,192 @@
+[
+  {
+    "event_id": "41115b9b-0836-43ca-8930-2df2180d150b",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "横琴金融基地公交站",
+        "category_name": "公交站",
+        "address": "珠海市横琴粤澳深度合作区横琴金融岛",
+        "distance_m": 900,
+        "source_url": "https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3863259.html",
+        "note": "官方交通指南：乘 N20、88、K11、K11区间在此下车，步行约900米（7分钟）到选手入口。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "finish",
+        "name": "海鸣桥公交站",
+        "category_name": "公交站/赛后接驳点",
+        "address": "珠海市横琴粤澳深度合作区横琴金融岛海鸣桥",
+        "distance_m": 50,
+        "source_url": "https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3863259.html",
+        "note": "完赛后取衣，步行约50米（1分钟）即到此站，乘赛后官方接驳车离场。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "横琴金融产业发展基地9号楼",
+        "category_name": "网约车上下客点",
+        "address": "珠海市横琴粤澳深度合作区海鸣桥头金融产业发展基地9号楼",
+        "distance_m": 400,
+        "source_url": "https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3863259.html",
+        "note": "打车建议定位此楼，下车后步行约400米到起点安检区，别让司机直接开到封路区。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "横琴口岸",
+        "category_name": "口岸/停车换乘点",
+        "address": "珠海市横琴粤澳深度合作区横琴口岸",
+        "source_url": "https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3863259.html",
+        "note": "口岸一带设停车区可换乘官方摆渡车，下车后步行约550米到安检；澳门选手赛前有专线直达口岸。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "凯信国际公寓（横琴口岸珠江国际金融中心店）",
+        "category_name": "公寓酒店",
+        "address": "珠海市香洲区荣粤道272号横琴·金融传媒中心公寓楼805房",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/102224444.html",
+        "note": "公寓位于金融岛横琴·金融传媒中心，携程页面标注距横琴北站步行约270米（约4分钟），赛前住金融岛最省通勤。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "青洲林记（横琴华发商都店）",
+        "category_name": "澳门风味大排档",
+        "address": "珠海市横琴粤澳深度合作区横琴华发商都北区A1022a、A1022c",
+        "source_url": "https://www.hengqin.gov.cn/invest-hengqin/cyfx/wl/shangmao/tsd/content/post_3750300.html",
+        "note": "合作区官方推荐的老字号澳门大排档，招牌猪骨鸡脚煲、古法羊腩煲，适合赛前碳水与赛后补给。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "天沐河生态长廊",
+        "category_name": "滨水公园/跑步绿道",
+        "address": "珠海市横琴粤澳深度合作区天沐河沿线",
+        "source_url": "https://www.hengqin.gov.cn/ghhjsj/2024/gyld/hqgy/content/post_3737535.html",
+        "note": "全长约7.2公里的滨河长廊，有环河绿道（大环线15公里），适合赛前试脚或赛后放松。"
+      }
+    ]
+  },
+  {
+    "event_id": "233efbab-f823-49e6-9d44-67a98a43cf2c",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "地铁21号线增城广场站",
+        "category_name": "地铁站",
+        "address": "广州市增城区广汕公路与荔新公路交叉路口",
+        "source_url": "https://news.ycwb.com/2018-08/29/content_30077013.htm",
+        "note": "21号线快线站，其中一个出入口就在增城万达广场门口；出站即到增城广场（往届起终点，2027年以官方公告为准）。"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "广汕高铁增城站",
+        "category_name": "高铁站",
+        "address": "广州市增城区",
+        "source_url": "https://www.gz.gov.cn/zt/zzyyzq/gqdt/content/post_9949876.html",
+        "note": "广汕铁路进入广州的第一站，粤东方向选手可高铁直达增城，再换乘地铁21号线进城区。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "广州增城富力万达嘉华酒店",
+        "category_name": "酒店",
+        "address": "广州市增城区荔城增城大道69号10幢",
+        "distance_m": 700,
+        "source_url": "https://www.guangzhouhotelschina.com/zh/near-zengcheng-square-1662038/",
+        "note": "距增城广场约0.7公里，步行可达起终点，起点附近住宿的首选。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "华记餐厅",
+        "category_name": "本地大排档",
+        "address": "广州市增城区荔城街洋角街24号",
+        "source_url": "https://api.nzpm.cn/nongjiale/13539.html",
+        "note": "开了20多年的本地大排档，招牌手撕鸡、炸云吞、网油猪肉丸；营业8:00-20:00，附近几乎没停车位。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "荔湖公园",
+        "category_name": "城市公园",
+        "address": "广州市增城区荔湖",
+        "source_url": "https://www.gz.gov.cn/xw/zwlb/gqdt/zcq/content/post_10621471.html",
+        "note": "往届赛道经过荔湖一带，湖景开阔，适合赛前散步热身。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "增江画廊",
+        "category_name": "滨江景观带",
+        "address": "广州市增城区增江沿岸",
+        "source_url": "https://www.gz.gov.cn/xw/zwlb/gqdt/zcq/content/post_10621471.html",
+        "note": "往届路线沿增江行进，江边绿道平缓，适合赛前慢跑熟悉赛道氛围。"
+      }
+    ]
+  },
+  {
+    "event_id": "62b8d480-01e6-4c77-b23e-ec003ff06b3d",
+    "places": [
+      {
+        "kind": "transport",
+        "anchor": "finish",
+        "name": "广珠城轨容桂站",
+        "category_name": "城际铁路站",
+        "address": "广东省佛山市顺德区容桂街道碧桂南路",
+        "source_url": "https://wapbaike.baidu.com/item/%E5%AE%B9%E6%A1%82%E7%AB%99/23767802",
+        "note": "广珠城际中间站，D字头到广州南约20分钟；到渔人码头可乘323/324路至信德上城（渔人码头南）站，下车步行约3分钟。"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "佛山顺德海骏达希尔顿酒店",
+        "category_name": "五星级酒店",
+        "address": "广东省佛山市顺德区容桂街道振华社区桂洲大道中67号",
+        "source_url": "https://www.hilton.com.cn/zh-CN/hotel/foshan/FUOHIHI/room7902.html",
+        "note": "酒店就占海骏达中心1-20层，起点海骏达城之内，起跑日零通勤。"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "红星光发煲仔饭（大石街店）",
+        "category_name": "顺德菜/煲仔饭",
+        "address": "佛山市顺德区容桂街道大石街40号",
+        "source_url": "https://tw.trip.com/restaurant/china/foshan/detail/hongxing-guangfa-clay-pot-rice-32761368/",
+        "note": "容桂老字号煲仔饭，招牌窝蛋牛肉、腊味、黄鳝排骨；营业11:00-14:00、17:00-20:00，饭点要排队。"
+      },
+      {
+        "kind": "food",
+        "anchor": "finish",
+        "name": "赏当年顺德菜·民国餐馆（容桂店）",
+        "category_name": "顺德菜",
+        "address": "佛山市顺德区容桂街道东堤路7号E栋首层（渔人码头食品厂园区E座）",
+        "source_url": "https://you.ctrip.com/food/207/78848315.html",
+        "note": "开在渔人码头园区里，全程终点冲线后就近吃饭；人均约60元，招牌薄荷叶大虾、果木烧鸡。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "文塔公园",
+        "category_name": "城市公园",
+        "address": "佛山市顺德区容桂街道天佑城旁",
+        "source_url": "https://tw.trip.com/travel-guide/attraction/foshan/wenta-park-18257289",
+        "note": "海骏达城与天佑城商圈旁的免费公园，园内有清代文塔，赛前散步消食很方便。"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "柴油机1959",
+        "category_name": "文创园区",
+        "address": "佛山市顺德区容桂街道（渔人码头一带）",
+        "source_url": "https://www.foshanplus.cn/news/300356886.html",
+        "note": "工业风艺术装置与非遗体验的文创园，与终点渔人码头相邻，完赛后可顺路打卡。"
+      }
+    ]
+  }
+]

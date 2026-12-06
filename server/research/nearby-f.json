@@ -1,0 +1,156 @@
+[
+  {
+    "event_id": "2e3f568d-469d-4562-aa2d-a278fe6d8b4f",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "肇庆星湖大酒店",
+        "category_name": "酒店",
+        "address": "肇庆市端州区端州四路37号",
+        "source_url": "https://www.163.com/dy/article/JH24I7BP0514FUQ0.html",
+        "note": "位于七星岩牌坊广场对面，出门即起跑区，赛后回房休整最省事"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "白天鹅迎宾馆（肇庆湖滨店）",
+        "category_name": "酒店",
+        "address": "肇庆市端州区天宁北路82号",
+        "source_url": "https://www.163.com/dy/article/JH24I7BP0514FUQ0.html",
+        "note": "步行约2分钟可到七星岩牌坊广场和紫荆西堤，赛后吃饭逛街都顺路"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "诺华廷酒店（肇庆七星岩牌坊店）",
+        "category_name": "酒店",
+        "address": "肇庆市端州区天宁北路63号合百利广场东门六福珠宝电梯上11楼",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/8628004.html",
+        "note": "前台在合百利广场东门六福珠宝旁电梯上11楼，导航到广场东门更好找"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "肇庆星酒店",
+        "category_name": "酒店",
+        "address": "肇庆市端州区端州四路10号星湖国际广场F1",
+        "source_url": "https://www.163.com/dy/article/JH24I7BP0514FUQ0.html",
+        "note": "开在星湖国际广场F1，取房和吃饭逛街在同一综合体"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "紫荆西堤文创街区",
+        "category_name": "美食",
+        "address": "肇庆市端州区牌坊广场西侧",
+        "source_url": "https://baijiahao.baidu.com/s?id=1881998777430455534",
+        "note": "星湖畔夜市，75个以上摊位，裹蒸粽、炭烤生蚝等本地小吃，赛后晚餐首选"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "肥仔伟裹蒸粽专卖店",
+        "category_name": "美食",
+        "address": "肇庆市端州区端州四路41号第26卡（牌坊东公交车站处）",
+        "source_url": "https://m.map.360.cn/m/search/detail/pid=bf850e305b3b034e",
+        "note": "牌坊东公交站旁、星湖大酒店西侧约300米，可买裹蒸粽当赛后补给和伴手礼"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "K01路公交快线（七星岩牌坊东—肇庆东站）",
+        "category_name": "交通",
+        "address": "七星岩牌坊东站（牌坊广场一侧）",
+        "source_url": "https://www.zhaoqing.gov.cn/zmhd/hygq/content/post_3041539.html",
+        "note": "往返肇庆东站最快的公交，全程8个站，单程约45分钟"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "start",
+        "name": "七星岩（星湖旅游景区）",
+        "category_name": "景点",
+        "address": "肇庆市端州区星湖大道",
+        "source_url": "https://baijiahao.baidu.com/s?id=1881998777430455534",
+        "note": "5A景区，门票70元；牌坊广场就在景区入口一带，晚上20:00有音乐喷泉，周一暂停"
+      }
+    ]
+  },
+  {
+    "event_id": "ba14b1c6-7acd-4df9-9d16-1ec5d33d7e4e",
+    "places": [
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "舒宸酒店（揭阳古城进贤门店）",
+        "category_name": "酒店",
+        "address": "揭阳市榕城区榕华大道75号",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/124330800.html",
+        "note": "距揭阳客运站步行270米约5分钟，从客运站过来落脚很方便"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "start",
+        "name": "揭阳古城进贤门丽柏酒店",
+        "category_name": "酒店",
+        "address": "揭阳市榕城区进贤门大道115号",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/133581551.html",
+        "note": "2026年新开业，距揭阳客运站驾车2.1公里约6分钟"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "凯里亚德酒店（揭阳榕城揭阳楼店）",
+        "category_name": "酒店",
+        "address": "揭阳市榕城区东升街道揭阳大道北辅路",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/136056269.html",
+        "note": "2026年开业，距揭阳南站驾车2.4公里约7分钟，适合终点在揭阳楼一侧的选手"
+      },
+      {
+        "kind": "hotel",
+        "anchor": "finish",
+        "name": "城栖·美居酒店（揭阳楼店）",
+        "category_name": "酒店",
+        "address": "揭阳市榕城区东升街道揭阳大道北辅路中国邮政东北方140m",
+        "source_url": "https://m.ctrip.com/html5/hotel/hoteldetail/135807136.html",
+        "note": "2026年开业，距揭阳南站驾车3.1公里约8分钟"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "牛潮里（古城店）",
+        "category_name": "美食",
+        "address": "揭阳市榕城区中山路与思贤路交叉口",
+        "source_url": "https://m.163.com/local/article/L475R22O04179HUU.html",
+        "note": "牛肉火锅和鲜牛肉粿条汤，门口“揭阳”“古城”大字是打卡点，赛后来一碗最踏实"
+      },
+      {
+        "kind": "food",
+        "anchor": "start",
+        "name": "阿嬷的食堂",
+        "category_name": "美食",
+        "address": "揭阳市榕城区打铜街与西马路交汇处（石狮桥前）",
+        "source_url": "https://m.163.com/local/article/L475R22O04179HUU.html",
+        "note": "专做电影同款潮汕小吃无米粿，逛古城顺路吃"
+      },
+      {
+        "kind": "transport",
+        "anchor": "start",
+        "name": "106路公交（高铁揭阳站—进贤门总站）",
+        "category_name": "交通",
+        "address": "进贤门总站（揭阳市榕城区）",
+        "source_url": "https://www.modiauto.com.cn/cx/bus_23096.html",
+        "note": "从高铁揭阳站直达进贤门总站，途经汽车总站、东风广场，进贤门城楼一带就是古城起跑区"
+      },
+      {
+        "kind": "sightseeing",
+        "anchor": "finish",
+        "name": "揭阳楼广场",
+        "category_name": "景点",
+        "address": "揭阳市区东入口环市北路与新阳东路交界处",
+        "source_url": "https://wapbaike.baidu.com/item/%E6%8F%AD%E9%98%B3%E6%A5%BC%E5%B9%BF%E5%9C%BA/10254594",
+        "note": "广场面积30余万平方米，主体揭阳楼高38米，终点揭阳楼南侧即在此广场一带"
+      }
+    ]
+  }
+]
