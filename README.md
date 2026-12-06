@@ -34,6 +34,8 @@ node --test tests/
 
 HBuilderX 的配置、原生运行时与打包方式依其实际版本和发行条款使用。当前辅助脚本 `check-sfc.mjs` / `check-bindings.mjs` 默认读取本机 `D:/HBuilderX` 的 Vue 编译器，其他机器需调整路径；它们只做静态检查，不能替代原生验收。
 
+Fork 后自行分发时，请配置自己的 DCloud AppID、包名、签名、服务 / 快照地址和支持入口，并确认所用品牌与素材的授权。
+
 ### 可选的赛事后端与管理后台
 
 后端为 FastAPI + PostgreSQL，管理后台为 Vue 3 + Vite。只使用公开快照时，手机不依赖本地后端在线。
