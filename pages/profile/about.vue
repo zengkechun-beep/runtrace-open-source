@@ -26,13 +26,13 @@
 
         <view class="setting-row column">
           <view class="setting-main">
-            <text class="setting-label">赛事同步服务地址</text>
+            <text class="setting-label">自定义赛事服务（可选）</text>
             <text class="setting-hint">仅用于拉取公共赛事资料，不涉及任何个人数据</text>
           </view>
           <input
             class="setting-input"
             v-model="apiBase"
-            placeholder="http://10.0.2.2:8000"
+            placeholder="留空即可使用公共赛事快照"
             @blur="saveApiBase"
           />
           <view class="setting-actions">
@@ -43,8 +43,8 @@
 
         <view class="setting-row column">
           <view class="setting-main">
-            <text class="setting-label">离线快照地址</text>
-            <text class="setting-hint">电脑不在线时，用这份全量快照更新赛事资料（留空不启用）</text>
+            <text class="setting-label">赛事快照地址（可选）</text>
+            <text class="setting-hint">默认直接获取公共赛事资料，无需运行电脑或配置服务器</text>
           </view>
           <input
             class="setting-input"
@@ -170,13 +170,11 @@
 <script>
 import { ensureRepositories, describePageError } from '../../services/running/db-access.js'
 import { GUANGDONG_CITIES } from '../../services/events/event-service.js'
-import { SYNC_API_DEFAULT_BASE_URL } from '../../services/sync/sync-api.js'
+import { updatePublicEvents } from '../../services/sync/public-events.js'
 import { SNAPSHOT_URL_KEY } from '../../services/sync/snapshot-service.js'
 import { SNAPSHOT_DEFAULT_URL } from '../../services/sync/snapshot-api.js'
 import { isReminderEnabled, NOTIFY_ENABLED_KEY } from '../../services/notify/reminder-service.js'
 import { exportCalendar } from '../../services/calendar/calendar-service.js'
-import { createSyncApi } from '../../services/sync/sync-api.js'
-import { syncEvents } from '../../services/sync/sync-service.js'
 import { formatSyncTime, loadSyncState } from '../../services/sync/sync-state.js'
 import manifest from '../../manifest.json'
 
@@ -210,14 +208,14 @@ export default {
       return index >= 0 ? index : 0
     },
     apiBaseHint() {
-      return this.apiBase ? '留空或恢复默认可使用内置地址' : `默认：${SYNC_API_DEFAULT_BASE_URL}`
+      return this.apiBase ? '使用自定义服务，不可达时尝试快照' : '无需填写：默认直接使用公共赛事快照'
     },
     syncHint() {
       return this.syncText ? `赛事资料：${this.syncText}` : '赛事资料：尚未同步'
     },
     snapshotUrlHint() {
       return this.snapshotUrl
-        ? '触发同步且本机服务不可达时自动使用'
+        ? '点击更新资料时使用此地址'
         : `默认：${SNAPSHOT_DEFAULT_URL}`
     }
   },
@@ -261,9 +259,7 @@ export default {
       try {
         const repositories = this.repositories || (await ensureRepositories())
         this.repositories = repositories
-        const configured = await repositories.appSettings.getValue(API_BASE_KEY)
-        const api = createSyncApi({ baseUrl: configured || SYNC_API_DEFAULT_BASE_URL })
-        const summary = await syncEvents({ repositories, api, full: true })
+        const summary = await updatePublicEvents({ repositories, full: true })
         const syncState = await loadSyncState(repositories)
         this.lastSyncedAt = syncState.lastSyncedAt
         this.syncText = formatSyncTime(syncState.lastSyncedAt)

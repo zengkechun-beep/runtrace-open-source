@@ -33,6 +33,11 @@
           <text class="rt-title rt-serif headline">下一站，</text>
           <text class="rt-title rt-serif headline">跑向哪里？</text>
           <text class="intro-sub">去一座城，留下一段属于你的跑迹。</text>
+          <view class="catalogue-update rt-tap" @click="updateCatalogue">
+            <text>{{ updatingCatalogue ? '正在更新赛事…' : '更新公共赛事资料' }}</text>
+            <rt-icon name="refresh" :size="14" :color="ICON_ACCENT" />
+          </view>
+          <text v-if="catalogueError" class="catalogue-error">{{ catalogueError }}</text>
         </view>
 
         <!-- 搜索 -->
@@ -214,6 +219,8 @@ import {
   projectFullLabel
 } from '../../services/home/home-present.js'
 import { ICON_MUTED, ICON_ACCENT, ICON_INK } from '../../utils/icons.js'
+import bundledEvents from '../../static/data/events-seed.json'
+import { ensureBundledEvents, updatePublicEvents } from '../../services/sync/public-events.js'
 
 const DEFAULT_CITY = '广州'
 const CITY_SETTING_KEY = 'home.city'
@@ -237,6 +244,8 @@ export default {
       citySheet: false,
       locationHint: '',
       lastSyncedAt: null,
+      updatingCatalogue: false,
+      catalogueError: '',
       today: todayDateOnly(),
       home: {
         recommended: [],
@@ -318,6 +327,7 @@ export default {
         if (!this.repositories) {
           this.repositories = await ensureRepositories()
         }
+        await ensureBundledEvents(this.repositories, bundledEvents)
         await this.applySavedCity(this.repositories)
         const today = todayDateOnly()
         this.today = today
@@ -336,6 +346,23 @@ export default {
     },
     reload() {
       return this.loadHome({ silent: false })
+    },
+    async updateCatalogue() {
+      if (this.updatingCatalogue) return
+      this.updatingCatalogue = true
+      this.catalogueError = ''
+      try {
+        const repositories = this.repositories || (await ensureRepositories())
+        this.repositories = repositories
+        await updatePublicEvents({ repositories })
+        await this.loadHome({ silent: true })
+        uni.showToast({ title: '赛事资料已更新', icon: 'none' })
+      } catch (error) {
+        this.catalogueError = describePageError(error, '更新失败，可继续浏览本地资料')
+        uni.showToast({ title: '更新失败，已保留本地资料', icon: 'none' })
+      } finally {
+        this.updatingCatalogue = false
+      }
     },
     async applySavedCity(repositories) {
       try {
@@ -813,6 +840,8 @@ export default {
   font-size: 23rpx;
   color: #61736C;
 }
+.catalogue-update { display: flex; align-items: center; gap: 12rpx; margin-top: 24rpx; color: #237B65; font-size: 25rpx; }
+.catalogue-error { display: block; margin-top: 12rpx; font-size: 23rpx; color: #9A5045; line-height: 1.6; }
 .updated-at {
   display: block;
   margin-top: 30rpx;

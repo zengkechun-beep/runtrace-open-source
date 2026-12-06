@@ -2,8 +2,8 @@
     "name" : "跑迹",
     "appid" : "__UNI__1860E42",
     "description" : "跑迹 RunTrace V1.0 单机版：马拉松赛事查询与个人跑马档案",
-    "versionName" : "1.0.2",
-    "versionCode" : "102",
+    "versionName" : "1.0.3",
+    "versionCode" : "104",
     "transformPx" : false,
     "uniStatistics" : {
         "enable" : false
@@ -44,6 +44,7 @@
                 "packagename" : "com.runtrace.app",
                 "minSdkVersion" : 21,
                 "targetSdkVersion" : 35,
+                "abiFilters" : [ "arm64-v8a", "armeabi-v7a", "x86" ],
                 "permissions" : [
                     "<uses-permission android:name=\"android.permission.INTERNET\"/>",
                     "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",

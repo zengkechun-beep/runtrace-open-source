@@ -115,7 +115,7 @@
         <text class="load-more-text">{{ loadingMore ? '正在加载…' : hasMore ? '加载更多' : '已经到底了，共 ' + total + ' 场' }}</text>
       </view>
 
-      <text class="footnote">示例赛事 · 报名状态以赛事官方信息为准</text>
+      <text class="footnote">报名状态与交通安排以赛事官方信息为准</text>
     </view>
   </view>
 </template>
@@ -136,15 +136,12 @@ import {
   loadCityOptions,
   toggleFavorite
 } from '../../services/events/event-service.js'
-import { createSyncApi, SYNC_API_DEFAULT_BASE_URL, SYNC_ERROR_CODES } from '../../services/sync/sync-api.js'
-import { createSnapshotApi, SNAPSHOT_DEFAULT_URL } from '../../services/sync/snapshot-api.js'
-import { applySnapshot, SNAPSHOT_URL_KEY } from '../../services/sync/snapshot-service.js'
+import { SYNC_ERROR_CODES } from '../../services/sync/sync-api.js'
+import bundledEvents from '../../static/data/events-seed.json'
+import { ensureBundledEvents, updatePublicEvents } from '../../services/sync/public-events.js'
 import { applyPendingFilters, consumePendingEventQuery } from '../../services/home/navigation-bridge.js'
-import { syncEvents } from '../../services/sync/sync-service.js'
 import { formatSyncTime, loadSyncState } from '../../services/sync/sync-state.js'
 import loadGuard from '../../mixins/load-guard.js'
-
-const API_BASE_KEY = 'sync.api_base'
 
 const PAGE_SIZE = 10
 
@@ -182,7 +179,6 @@ export default {
       registrationOptions: REGISTRATION_STATUS_OPTIONS,
       syncStatus: 'idle',
       syncError: '',
-      snapshotError: '',
       lastSyncedAt: null,
       syncSummary: null
     }
@@ -197,9 +193,9 @@ export default {
       return this.lastSyncedAt ? '已同步' : '尚未同步'
     },
     syncHint() {
-      if (this.syncStatus === 'syncing') return '正在从赛事服务拉取最新赛事资料…'
+      if (this.syncStatus === 'syncing') return '正在更新公共赛事资料…'
       if (this.syncStatus === 'snapshot') {
-        return `电脑不在线，已用离线快照更新：${formatSyncTime(this.lastSyncedAt)}`
+        return `已从公共快照更新：${formatSyncTime(this.lastSyncedAt)}`
       }
       if (this.syncStatus === 'failed' || this.syncStatus === 'offline') {
         return this.syncError || '同步失败，可继续使用本地缓存并稍后重试'
@@ -303,76 +299,21 @@ export default {
       if (this.syncStatus === 'syncing') return
       this.syncStatus = 'syncing'
       this.syncError = ''
-      this.snapshotError = ''
       try {
         const repositories = this.repositories || (await ensureRepositories())
         this.repositories = repositories
-        const configured = await repositories.appSettings.getValue(API_BASE_KEY)
-        try {
-          const api = createSyncApi({ baseUrl: configured || SYNC_API_DEFAULT_BASE_URL })
-          const summary = await syncEvents({ repositories, api, full })
-          this.syncSummary = summary
-          this.lastSyncedAt = summary.lastSyncedAt
-          this.syncStatus = 'success'
-          this.cities = await loadCityOptions(repositories)
-          await this.reload({ reset: true })
-          if (full) {
-            uni.showToast({ title: `已重新校准 ${summary.fetched} 场赛事`, icon: 'none' })
-          } else {
-            uni.showToast({ title: summary.fetched ? '同步完成' : '已是最新数据', icon: 'none' })
-          }
-          return
-        } catch (error) {
-          // 本机服务不可达：如果配了离线快照地址，就用快照更新，不让用户卡在「无网络」。
-          if (!this.isOfflineSyncError(error)) throw error
-          const applied = await this.applySnapshotFallback(repositories)
-          if (!applied) throw error
-        }
-      } catch (error) {
-        const code = error && error.code
-        const offline =
-          code === SYNC_ERROR_CODES.NETWORK_UNAVAILABLE || code === SYNC_ERROR_CODES.TIMEOUT
-        this.syncStatus = offline ? 'offline' : 'failed'
-        this.syncError =
-          this.snapshotError || (error && error.message ? error.message : '同步失败，请稍后重试')
-        uni.showToast({ title: offline ? '无网络，已使用本地缓存' : '同步失败', icon: 'none' })
-      }
-    },
-    isOfflineSyncError(error) {
-      const code = error && error.code
-      return (
-        code === SYNC_ERROR_CODES.NETWORK_UNAVAILABLE ||
-        code === SYNC_ERROR_CODES.TIMEOUT ||
-        code === SYNC_ERROR_CODES.NOT_CONFIGURED
-      )
-    },
-    /**
-     * 离线快照兜底：拉取发布好的全量快照并整体校正本地赛事资料。
-     * 没配地址 / 快照也失败时返回 false，由调用方按原来的「无网络」流程提示。
-     */
-    async applySnapshotFallback(repositories) {
-      let url = ''
-      try {
-        url = (await repositories.appSettings.getValue(SNAPSHOT_URL_KEY)) || ''
-      } catch (error) {
-        return false
-      }
-      if (!url) url = SNAPSHOT_DEFAULT_URL
-      if (!url) return false
-      try {
-        const api = createSnapshotApi({ url })
-        const payload = await api.fetchSnapshot()
-        const summary = await applySnapshot({ repositories, snapshot: payload })
+        const summary = await updatePublicEvents({ repositories, full })
         this.syncSummary = summary
-        this.lastSyncedAt = summary.appliedAt
-        this.syncStatus = 'snapshot'
+        this.lastSyncedAt = summary.lastSyncedAt
+        this.syncStatus = summary.source === 'snapshot' ? 'snapshot' : 'success'
         this.cities = await loadCityOptions(repositories)
         await this.reload({ reset: true })
-        uni.showToast({ title: `已用离线快照更新 ${summary.total} 场`, icon: 'none' })
-        return true
+        uni.showToast({ title: summary.source === 'snapshot' ? '公共赛事资料已更新' : '赛事资料同步完成', icon: 'none' })
       } catch (error) {
-        this.snapshotError = error && error.message ? error.message : '离线快照更新失败'
-        return false
+        const offline = [SYNC_ERROR_CODES.NETWORK_UNAVAILABLE, SYNC_ERROR_CODES.TIMEOUT].includes(error && error.code)
+        this.syncStatus = offline ? 'offline' : 'failed'
+        this.syncError = error && error.message ? error.message : '更新失败，可继续浏览本地资料'
+        uni.showToast({ title: '更新失败，已保留本地资料', icon: 'none' })
       }
     },
     async reload({ reset = true } = {}) {
@@ -389,6 +330,7 @@ export default {
       try {
         if (!this.repositories) {
           this.repositories = await ensureRepositories()
+          await ensureBundledEvents(this.repositories, bundledEvents)
           this.cities = await loadCityOptions(this.repositories)
           await this.loadSyncStatus()
         }

@@ -1,5 +1,7 @@
 # Android 发布：从代码到跑友手机（2026-11-29）
 
+> 最新公开安装包：GitHub Releases 的 [v1.0.3](https://github.com/zengkechun-beep/runtrace-open-source/releases/tag/v1.0.3)，构建号 104。普通用户只需安装 APK，默认直接使用内置公共快照。下面保留开发打包与签名注意事项；本次结果见 [v1.0.3 发布说明](releases/v1.0.3.md)。
+
 目标：给「自己 + 几个跑友」一个**能装、能解释权限、能长期用**的 APK。不走应用商店。
 
 ## 0. 现状

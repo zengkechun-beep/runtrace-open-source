@@ -1,0 +1,23 @@
+{
+  "version": "202612062",
+  "prompt": "template",
+  "title": "跑迹隐私说明",
+  "message": "欢迎使用跑迹。成绩、照片与个人跑马档案保存在本机；公共赛事资料由你主动点击更新。<br/>App 使用 DCloud 原生引擎运行，引擎会处理必要的设备、应用及故障信息。请先阅读<a href=\"static/privacy.html\">《跑迹隐私政策》</a>，了解数据用途与第三方说明，再选择是否同意。",
+  "buttonAccept": "同意并继续",
+  "buttonRefuse": "不同意并退出",
+  "hrefLoader": "default",
+  "backToExit": true,
+  "disagreeMode": {
+    "support": false,
+    "loadNativePlugins": false,
+    "visitorEntry": false,
+    "showAlways": true
+  },
+  "styles": {
+    "backgroundColor": "#FFFEF9",
+    "borderRadius": "12px",
+    "title": { "color": "#233C33" },
+    "buttonAccept": { "color": "#237B65" },
+    "buttonRefuse": { "color": "#61736C" }
+  }
+}
